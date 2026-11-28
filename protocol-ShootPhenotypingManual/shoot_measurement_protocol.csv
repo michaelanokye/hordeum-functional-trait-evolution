@@ -1,0 +1,12 @@
+trait_group,trait ,trait_abbreviations,description,method,functional_importance,reference,year
+Vegetative,Flag leaf length (cm),ll,Manually measured with a folding rule from the leaf collar to the tip of the blade,manual,"Gas exchange, heat load","(Stubbs & Wilson, 2004)",2021-2023
+,Flag leaf width (cm),lw,Manually measured with a folding rule at the widest section of the leaf blade,manual,"Gas exchange, heat load","(Stubbs & Wilson, 2004)",2021-2023
+,Plant height (cm),hgt,Manually measured from the base of the main tiller (at the soil level) to the collar of the spike,manual,"Reflects plant productivity, nutrient availability, competition for light, and growth strategy","(Moles et al., 2009; Li & Prentice, 2024)",2021-2023
+,Dry shoot biomass after 30 days (g),sb.dw,Whole shoot biomass aboveground was cut and dried in paper bags for 72 hrs in a fan-assisted oven set to 65 degrees celsius before weighing,manual,Proxy for plant productivity (growth rate),"(Qu�tier et al., 2007; Zieschank & Junker, 2023)",2022-2023
+,Stem diameter at the base (mm),cd.base,Measured at harvest on the mid-sections between the first and second nodes above the soil surface using a digital caliper,manual,Reflects growth potential and mortality risk from biomechanical or hydraulic failure,"(D�az et al., 2016)","2021, 2023"
+,Shoot biomass at harvest (g),sb.har,Dry biomass of the whole shoot aboveground was weighed post-harvest,manual,Proxy for plant productivity,"(Qu�tier et al., 2007; Zieschank & Junker, 2023)",2022-2023
+Reproductive ,Days to flowering,dth.ar,Determined as the number of days from repotting to the outdoors until the first awns from the flag leaf appeared,manual,"Proxy for fitness, yield","(Gaudinier & Blackman, 2020)",2021-2023
+,Floret number,fn,Manually counted using a digital hand tally counter,manual,Proxy for yield,"(Alqudah & Schnurbusch, 2014; Alqudah et al., 2021; Liu et al., 2022)",2021-2022
+,Spike length (cm),spl,"Manually measured from the collar of the spike to the tip, excluding the awns that extend beyond the spike",manual,Proxy for yield,"(Alqudah & Schnurbusch, 2014; Alqudah et al., 2021; Liu et al., 2022)",2021-2023
+,Reproductive biomass (g),rb.har,Represents the weight of spikes measured after harvest,manual,Measures reproductive efficiency,"(Unkovich et al., 2010)",2022-2023
+,Harvest index,hi,Harvest index = (Spike biomass at harvest (g))/(dry shoot biomass at harvest (g)) ,calculated,Measure of reproductive efficiency,"(Unkovich et al., 2010)",2022-2023
