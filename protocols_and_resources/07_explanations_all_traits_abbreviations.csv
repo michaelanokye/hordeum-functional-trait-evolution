@@ -1,0 +1,26 @@
+trait_abrv,trait_full_name
+fla,Flag leaf area
+ll,Flag leaf length
+lw,Flag leaf width
+hgt,Plant height
+sb.dw,Dry shoot biomass 30 DAP
+cd.base,Stem diameter at base
+sb.har,Shoot biomass at harvest
+dth.ar,Days to flowering after repotting
+fn,Floret number
+spl,Spike length
+rb.har,Reproductive biomass at harvest
+sla,Specific leaf area
+fl.n,Flag leaf nitrogen
+fl.c,Flag leaf carbon
+fl.cnr,Flag leaf C:N ratio
+grn.n,Grain nitrogen
+grn.c,Grain carbon
+grn.cnr,Grain C:N ratio
+seed.length,Grain length
+seed.width,Grain width
+seed.lwr,Grain L:W ratio
+seed.area,Grain area
+tgw,Thousand grain weight
+seed.circ,Grain circularity
+hi,Harvest index
