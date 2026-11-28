@@ -1,0 +1,13 @@
+env,model,value
+Bio3_T,simple,12
+Bio4_T,simple,10
+Bio8_T,simple,5
+Bio9_T,simple,10
+Bio17_P,simple,1
+Bio19_P,simple,11
+Bio3_T,partial,5
+Bio4_T,partial,5
+Bio8_T,partial,7
+Bio9_T,partial,9
+Bio17_P,partial,0.9
+Bio19_P,partial,3

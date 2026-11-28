@@ -1,0 +1,1103 @@
+experiment,experiment_types,accession,accession_full_name,accession_ids,acc.common.all.years,years.to.add,genus,guide,species.short,life_form,ecotype,substrate,replicate,ID,block,move_to_vern,planted_on_field,flowering_date,emergence_date,fla,sla
+MA_21,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,1,,17/12/2020,23/03/2021,18/05/2021,17/12/2020,2.8,0.225806452
+MA_21,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,2,,17/12/2020,23/03/2021,17/05/2021,17/12/2020,2.8,0.224
+MA_21,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,3,,17/12/2020,23/03/2021,20/05/2021,17/12/2020,3.5,0.227272727
+MA_21,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,4,,17/12/2020,23/03/2021,18/05/2021,17/12/2020,2.6,0.175675676
+MA_21,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,5,,17/12/2020,23/03/2021,25/05/2021,17/12/2020,2,0.202020202
+MA_21,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,6,,17/12/2020,23/03/2021,25/05/2021,17/12/2020,2.2,0.196428571
+MA_21,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,7,,17/12/2020,23/03/2021,23/05/2021,17/12/2020,2,0.2
+MA_21,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,8,,17/12/2020,23/03/2021,23/05/2021,17/12/2020,2.3,0.1796875
+MA_21,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,9,,18/12/2020,23/03/2021,01/06/2021,18/12/2020,6.2,0.29245283
+MA_21,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,10,,18/12/2020,23/03/2021,30/05/2021,18/12/2020,5.3,0.289617486
+MA_21,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,11,,18/12/2020,23/03/2021,31/05/2021,18/12/2020,8.6,0.282894737
+MA_21,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,12,,18/12/2020,23/03/2021,30/05/2021,18/12/2020,1.5,0.202702703
+MA_21,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,13,,18/12/2020,23/03/2021,25/05/2021,18/12/2020,1.6,0.242424242
+MA_21,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,14,,18/12/2020,23/03/2021,27/05/2021,18/12/2020,1.5,0.214285714
+MA_21,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,15,,18/12/2020,23/03/2021,27/05/2021,18/12/2020,1.3,0.209677419
+MA_21,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,16,,18/12/2020,23/03/2021,25/05/2021,18/12/2020,2,0.21978022
+MA_21,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,17,,21/12/2020,23/03/2021,17/05/2021,21/12/2020,3.5,0.194444444
+MA_21,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,18,,21/12/2020,23/03/2021,16/05/2021,21/12/2020,5.1,0.225663717
+MA_21,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,19,,21/12/2020,23/03/2021,17/05/2021,21/12/2020,4,0.204081633
+MA_21,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,20,,21/12/2020,23/03/2021,16/05/2021,21/12/2020,3.4,0.236111111
+MA_21,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,21,,21/12/2020,23/03/2021,21/05/2021,21/12/2020,4,0.197044335
+MA_21,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,22,,21/12/2020,23/03/2021,20/05/2021,21/12/2020,4,0.217391304
+MA_21,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,23,,21/12/2020,23/03/2021,23/05/2021,21/12/2020,2.9,0.254385965
+MA_21,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,24,,21/12/2020,23/03/2021,23/05/2021,21/12/2020,4.7,0.201716738
+MA_21,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,1,25,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,2.1,0.132911392
+MA_21,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,2,26,,21/12/2020,23/03/2021,01/06/2021,21/12/2020,3,0.12345679
+MA_21,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,3,27,,21/12/2020,23/03/2021,01/06/2021,21/12/2020,1.9,0.161016949
+MA_21,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,4,28,,21/12/2020,23/03/2021,01/06/2021,21/12/2020,1.6,0.170212766
+MA_21,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,29,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,1.4,0.202898551
+MA_21,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,30,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,1.3,0.254901961
+MA_21,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,31,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,1.2,0.24
+MA_21,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,32,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,1.9,0.2375
+MA_21,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,33,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,0.4,0.210526316
+MA_21,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,34,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,0.8,0.258064516
+MA_21,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,35,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,0.5,0.227272727
+MA_21,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,36,,21/12/2020,23/03/2021,13/05/2021,21/12/2020,0.5,0.238095238
+MA_21,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,1,41,,16/12/2020,23/03/2021,20/05/2021,16/12/2020,1.6,0.164948454
+MA_21,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,2,42,,16/12/2020,23/03/2021,23/05/2021,16/12/2020,1.3,0.166666667
+MA_21,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,3,43,,16/12/2020,23/03/2021,23/05/2021,16/12/2020,1.5,0.182926829
+MA_21,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,4,44,,16/12/2020,23/03/2021,21/05/2021,16/12/2020,1.8,0.163636364
+MA_21,exp1,Hpub_8538,Hordeum  pubiflorum ssp. halophilum,NGB8538,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,1,129,,21/12/2020,23/03/2021,03/06/2021,21/12/2020,1.7,0.191011236
+MA_21,exp1,Hpub_8538,Hordeum  pubiflorum ssp. halophilum,NGB8538,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,2,130,,21/12/2020,23/03/2021,03/06/2021,21/12/2020,1.6,0.205128205
+MA_21,exp1,Hpub_8538,Hordeum  pubiflorum ssp. halophilum,NGB8538,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,3,131,,21/12/2020,23/03/2021,03/06/2021,21/12/2020,1.5,0.208333333
+MA_21,exp1,Hpub_8538,Hordeum  pubiflorum ssp. halophilum,NGB8538,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,4,132,,21/12/2020,23/03/2021,03/06/2021,21/12/2020,1.2,0.244897959
+MA_21,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,49,,16/12/2020,23/03/2021,14/05/2021,16/12/2020,1.5,0.220588235
+MA_21,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,50,,16/12/2020,23/03/2021,13/05/2021,16/12/2020,1.2,0.206896552
+MA_21,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,51,,16/12/2020,23/03/2021,13/05/2021,16/12/2020,2,0.227272727
+MA_21,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,52,,16/12/2020,23/03/2021,17/05/2021,16/12/2020,0.5,0.217391304
+MA_21,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,45,,16/12/2020,23/03/2021,17/05/2021,16/12/2020,1.9,0.2
+MA_21,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,46,,16/12/2020,23/03/2021,16/05/2021,16/12/2020,2.5,0.227272727
+MA_21,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,47,,16/12/2020,23/03/2021,16/05/2021,16/12/2020,1.3,0.196969697
+MA_21,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,48,,16/12/2020,23/03/2021,16/05/2021,16/12/2020,1.3,0.270833333
+MA_21,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,53,,14/12/2020,23/03/2021,23/05/2021,14/12/2020,3.9,0.263513514
+MA_21,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,54,,14/12/2020,23/03/2021,23/05/2021,14/12/2020,6,0.283018868
+MA_21,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,55,,14/12/2020,23/03/2021,23/05/2021,14/12/2020,2.3,0.184
+MA_21,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,56,,14/12/2020,23/03/2021,23/05/2021,14/12/2020,4.5,0.266272189
+MA_21,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,57,,14/12/2020,23/03/2021,11/05/2021,14/12/2020,2.2,0.189655172
+MA_21,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,58,,14/12/2020,23/03/2021,11/05/2021,14/12/2020,2.8,0.233333333
+MA_21,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,59,,14/12/2020,23/03/2021,11/05/2021,14/12/2020,2.9,0.188311688
+MA_21,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,60,,14/12/2020,23/03/2021,13/05/2021,14/12/2020,2.6,0.224137931
+MA_21,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,61,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,3.3,0.15942029
+MA_21,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,62,,14/12/2020,23/03/2021,06/05/2021,14/12/2020,5.3,0.212851406
+MA_21,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,63,,14/12/2020,23/03/2021,06/05/2021,14/12/2020,4.6,0.248648649
+MA_21,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,64,,14/12/2020,23/03/2021,06/05/2021,14/12/2020,3.5,0.146443515
+MA_21,exp1,Hmur_6849,Hordeum  murinum ssp. glaucum,NGB6849,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,65,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,3.6,0.225
+MA_21,exp1,Hmur_6849,Hordeum  murinum ssp. glaucum,NGB6849,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,66,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,5.5,0.261904762
+MA_21,exp1,Hmur_6849,Hordeum  murinum ssp. glaucum,NGB6849,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,67,,14/12/2020,23/03/2021,06/05/2021,14/12/2020,4.6,0.255555556
+MA_21,exp1,Hmur_6849,Hordeum  murinum ssp. glaucum,NGB6849,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,68,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,3.3,0.230769231
+MA_21,exp1,Hmut_6546,Hordeum  muticum,NGB6546,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,1,73,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,3,0.205479452
+MA_21,exp1,Hmut_6546,Hordeum  muticum,NGB6546,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,2,74,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,2.9,0.208633094
+MA_21,exp1,Hmut_6546,Hordeum  muticum,NGB6546,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,3,75,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,3.7,0.192708333
+MA_21,exp1,Hmut_6546,Hordeum  muticum,NGB6546,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,4,76,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,4.3,0.232432432
+MA_21,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,69,,21/12/2020,23/03/2021,31/05/2021,21/12/2020,1.8,0.227848101
+MA_21,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,70,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,1.9,0.260273973
+MA_21,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,71,,21/12/2020,23/03/2021,31/05/2021,21/12/2020,1.3,0.265306122
+MA_21,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,72,,21/12/2020,23/03/2021,30/05/2021,21/12/2020,2,0.23255814
+MA_21,exp1,Hpat_6565,Hordeum  patagonicum,NGB6565,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,1,81,,21/12/2020,23/03/2021,28/06/2021,21/12/2020,2.1,0.142857143
+MA_21,exp1,Hpat_6565,Hordeum  patagonicum,NGB6565,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,2,82,,21/12/2020,23/03/2021,21/06/2021,21/12/2020,1.3,0.166666667
+MA_21,exp1,Hpat_6565,Hordeum  patagonicum,NGB6565,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,3,83,,21/12/2020,23/03/2021,23/06/2021,21/12/2020,2.1,0.152173913
+MA_21,exp1,Hpat_6565,Hordeum  patagonicum,NGB6565,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,4,84,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,2,0.15625
+MA_21,exp1,Hpat_6881,Hordeum  patagonicum,NGB6881,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,1,77,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,0.2,0.333333333
+MA_21,exp1,Hpat_6881,Hordeum  patagonicum,NGB6881,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,2,78,,21/12/2020,23/03/2021,06/06/2021,21/12/2020,0.2,0.333333333
+MA_21,exp1,Hpat_6881,Hordeum  patagonicum,NGB6881,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,3,79,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,0.2,0.25
+MA_21,exp1,Hpat_6881,Hordeum  patagonicum,NGB6881,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,4,80,,21/12/2020,23/03/2021,03/06/2021,21/12/2020,0.2,0.333333333
+MA_21,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,89,,21/12/2020,23/03/2021,18/06/2021,21/12/2020,0.7,0.189189189
+MA_21,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,90,,21/12/2020,23/03/2021,15/06/2021,21/12/2020,0.8,0.19047619
+MA_21,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,91,,21/12/2020,23/03/2021,15/06/2021,21/12/2020,0.9,0.1875
+MA_21,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,92,,21/12/2020,23/03/2021,15/06/2021,21/12/2020,0.9,0.204545455
+MA_21,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,85,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,0.9,0.176470588
+MA_21,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,86,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,0.8,0.145454545
+MA_21,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,87,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,0.9,0.230769231
+MA_21,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,88,,21/12/2020,23/03/2021,04/06/2021,21/12/2020,0.6,0.206896552
+MA_21,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,93,,21/12/2020,23/03/2021,19/05/2021,21/12/2020,2.5,0.182481752
+MA_21,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,94,,21/12/2020,23/03/2021,19/05/2021,21/12/2020,3,0.193548387
+MA_21,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,95,,21/12/2020,23/03/2021,18/05/2021,21/12/2020,2.6,0.184397163
+MA_21,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,96,,21/12/2020,23/03/2021,18/05/2021,21/12/2020,2.9,0.218045113
+MA_21,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,97,,21/12/2020,23/03/2021,25/05/2021,21/12/2020,5.5,0.192982456
+MA_21,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,98,,21/12/2020,23/03/2021,27/05/2021,21/12/2020,4.6,0.18699187
+MA_21,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,99,,21/12/2020,23/03/2021,23/05/2021,21/12/2020,4,0.186046512
+MA_21,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,100,,21/12/2020,23/03/2021,23/05/2021,21/12/2020,6.5,0.171503958
+MA_21,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,105,,16/12/2020,23/03/2021,25/05/2021,16/12/2020,3.7,0.196808511
+MA_21,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,106,,16/12/2020,23/03/2021,25/05/2021,16/12/2020,3.8,0.188118812
+MA_21,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,107,,16/12/2020,23/03/2021,23/05/2021,16/12/2020,4,0.210526316
+MA_21,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,108,,16/12/2020,23/03/2021,27/05/2021,16/12/2020,3.7,0.202185792
+MA_21,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,101,,16/12/2020,23/03/2021,27/05/2021,16/12/2020,3.2,0.181818182
+MA_21,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,102,,16/12/2020,23/03/2021,25/05/2021,16/12/2020,5.3,0.149295775
+MA_21,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,103,,16/12/2020,23/03/2021,25/05/2021,16/12/2020,3.6,0.175609756
+MA_21,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,104,,16/12/2020,23/03/2021,30/05/2021,16/12/2020,4,0.172413793
+MA_21,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,121,,17/12/2020,23/03/2021,30/04/2021,17/12/2020,6.9,0.259398496
+MA_21,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,122,,17/12/2020,23/03/2021,30/04/2021,17/12/2020,9.5,0.227272727
+MA_21,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,123,,17/12/2020,23/03/2021,30/04/2021,17/12/2020,10.1,0.231651376
+MA_21,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,124,,17/12/2020,23/03/2021,01/05/2021,17/12/2020,10,0.230946882
+MA_21,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,125,,17/12/2020,23/03/2021,27/04/2021,17/12/2020,5.5,0.188356164
+MA_21,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,126,,17/12/2020,23/03/2021,26/04/2021,17/12/2020,6.5,0.285087719
+MA_21,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,127,,17/12/2020,23/03/2021,26/04/2021,17/12/2020,10.2,0.250614251
+MA_21,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,128,,17/12/2020,23/03/2021,26/04/2021,17/12/2020,14.8,0.255172414
+MA_21,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,113,,14/12/2020,23/03/2021,06/05/2021,14/12/2020,3.9,0.222857143
+MA_21,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,114,,14/12/2020,23/03/2021,04/05/2021,14/12/2020,4.2,0.234636872
+MA_21,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,115,,14/12/2020,23/03/2021,04/05/2021,14/12/2020,7.3,0.201101928
+MA_21,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,116,,14/12/2020,23/03/2021,04/05/2021,14/12/2020,6.1,0.218637993
+MA_21,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,117,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,6.7,0.181571816
+MA_21,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,118,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,5.6,0.232365145
+MA_21,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,119,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,6.7,0.221854305
+MA_21,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,120,,14/12/2020,23/03/2021,07/05/2021,14/12/2020,6,0.212765957
+MA_21,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,1,109,,14/12/2020,23/03/2021,11/05/2021,14/12/2020,17.9,0.179358717
+MA_21,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,2,110,,14/12/2020,23/03/2021,09/05/2021,14/12/2020,22.3,0.234984194
+MA_21,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,3,111,,14/12/2020,23/03/2021,09/05/2021,14/12/2020,16.8,0.247058824
+MA_21,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,4,112,,14/12/2020,23/03/2021,11/05/2021,14/12/2020,16.5,0.222672065
+MA_21_excl,exp1,Hvul_Ancap2,Hordeum  vulgare L.,Ancap2,1,excld,Hordeum,Cultivated,Hanc,A,EL,ed73,1,718,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Ancap2,Hordeum  vulgare L.,Ancap2,1,excld,Hordeum,Cultivated,Hanc,A,EL,ed73,2,719,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Ancap2,Hordeum  vulgare L.,Ancap2,1,excld,Hordeum,Cultivated,Hanc,A,EL,ed73,3,720,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Bowman,Hordeum  vulgare L.,Bowman,1,excld,Hordeum,Cultivated,Hbow,A,EL,ed73,1,733,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Bowman,Hordeum  vulgare L.,Bowman,1,excld,Hordeum,Cultivated,Hbow,A,EL,ed73,2,734,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Bowman,Hordeum  vulgare L.,Bowman,1,excld,Hordeum,Cultivated,Hbow,A,EL,ed73,3,735,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_HOR1842,Hordeum  vulgare L.,HOR1842,1,excld,Hordeum,Cultivated,Hor1842,A,EL,ed73,1,661,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_HOR1842,Hordeum  vulgare L.,HOR1842,1,excld,Hordeum,Cultivated,Hor1842,A,EL,ed73,2,662,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_HOR1842,Hordeum  vulgare L.,HOR1842,1,excld,Hordeum,Cultivated,Hor1842,A,EL,ed73,3,663,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_K10877,Hordeum  vulgare L.,K10877,1,excld,Hordeum,Cultivated,Hk10877,A,EL,ed73,1,709,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_K10877,Hordeum  vulgare L.,K10877,1,excld,Hordeum,Cultivated,Hk10877,A,EL,ed73,2,710,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_K10877,Hordeum  vulgare L.,K10877,1,excld,Hordeum,Cultivated,Hk10877,A,EL,ed73,3,711,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Scarlett,Hordeum  vulgare L.,Scarlett,1,excld,Hordeum,Cultivated,Hsca,A,EL,ed73,1,736,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Scarlett,Hordeum  vulgare L.,Scarlett,1,excld,Hordeum,Cultivated,Hsca,A,EL,ed73,2,737,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Scarlett,Hordeum  vulgare L.,Scarlett,1,excld,Hordeum,Cultivated,Hsca,A,EL,ed73,3,738,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Sissy,Hordeum  vulgare L.,Sissy,1,excld,Hordeum,Cultivated,Hsis,A,EL,ed73,1,673,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Sissy,Hordeum  vulgare L.,Sissy,1,excld,Hordeum,Cultivated,Hsis,A,EL,ed73,2,674,,12/02/2021,23/03/2021,NA,NA,,
+MA_21_excl,exp1,Hvul_Sissy,Hordeum  vulgare L.,Sissy,1,excld,Hordeum,Cultivated,Hsis,A,EL,ed73,3,675,,12/02/2021,23/03/2021,NA,NA,,
+MA_22,exp1,Hvul_Arta,Hordeum vulgare L.,Arta,1,excld,Hordeum,Cultivated,Hart,A,EL,ed73,1,1,,07/01/2022,11/04/2022,23/04/2022,07/01/2022,21.8,0.371379898
+MA_22,exp1,Hvul_Arta,Hordeum vulgare L.,Arta,1,excld,Hordeum,Cultivated,Hart,A,EL,ed73,2,2,,07/01/2022,11/04/2022,23/04/2022,07/01/2022,15.9,0.364678899
+MA_22,exp1,Hvul_Arta,Hordeum vulgare L.,Arta,1,excld,Hordeum,Cultivated,Hart,A,EL,ed73,3,3,,07/01/2022,11/04/2022,22/04/2022,07/01/2022,16.9,0.317669173
+MA_22,exp1,Hvul_Arta,Hordeum vulgare L.,Arta,1,excld,Hordeum,Cultivated,Hart,A,EL,ed73,4,4,,07/01/2022,11/04/2022,22/04/2022,07/01/2022,18.2,0.292134831
+MA_22,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,1,6,,10/01/2022,11/04/2022,23/05/2022,10/01/2022,1.8,0.166666667
+MA_22,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,2,8,,10/01/2022,11/04/2022,23/05/2022,10/01/2022,3.1,0.269565217
+MA_22,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,3,453,,10/01/2022,11/04/2022,23/05/2022,10/01/2022,3.6,0.227848101
+MA_22,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,4,454,,10/01/2022,11/04/2022,23/05/2022,10/01/2022,3.5,0.233333333
+MA_22,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,1,233,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,2.7,0.287234043
+MA_22,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,2,235,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,4.8,0.268156425
+MA_22,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,3,236,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,4.8,0.259459459
+MA_22,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,4,681,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,2.3,0.25
+MA_22,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,1,13,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,4.3,0.294520548
+MA_22,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,2,15,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,5.9,0.201365188
+MA_22,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,3,16,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,4.5,0.216346154
+MA_22,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,4,463,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,7.4,0.192207792
+MA_22,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,241,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,4.9,0.202479339
+MA_22,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,243,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,4.5,0.216346154
+MA_22,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,244,,17/01/2022,11/04/2022,27/06/2022,17/01/2022,2.3,0.198275862
+MA_22,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,467,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,4,0.223463687
+MA_22,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,21,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1.8,0.290322581
+MA_22,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,693,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1,0.196078431
+MA_22,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,694,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,0.5,0.3125
+MA_22,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,696,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,3,0.204081633
+MA_22,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,26,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,2.1,0.189189189
+MA_22,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,28,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,2.5,0.19379845
+MA_22,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,473,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,2.1,0.2
+MA_22,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,474,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,3.3,0.1875
+MA_22,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,30,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,9.2,0.180746562
+MA_22,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,31,,17/01/2022,11/04/2022,14/05/2022,17/01/2022,6.6,0.225255973
+MA_22,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,701,,17/01/2022,11/04/2022,14/05/2022,17/01/2022,9.3,0.204395604
+MA_22,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,704,,17/01/2022,11/04/2022,20/05/2022,17/01/2022,7.8,0.195
+MA_22,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,33,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1.9,0.279411765
+MA_22,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,34,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,2.7,0.287234043
+MA_22,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,36,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,4.7,0.271676301
+MA_22,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,707,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,2.3,0.25
+MA_22,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,708,,28/02/2022,11/04/2022,20/05/2022,28/02/2022,6.7,0.17539267
+MA_22,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,37,,28/02/2022,11/04/2022,20/05/2022,28/02/2022,6.9,0.191135734
+MA_22,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,38,,28/02/2022,11/04/2022,20/05/2022,28/02/2022,6.3,0.166226913
+MA_22,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,38,,28/02/2022,11/04/2022,20/05/2022,28/02/2022,4.2,0.185840708
+MA_22,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,1,41,,28/02/2022,11/04/2022,14/06/2022,28/02/2022,2,0.235294118
+MA_22,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,2,42,,28/02/2022,11/04/2022,14/06/2022,28/02/2022,0.8,0.296296296
+MA_22,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,3,43,,28/02/2022,11/04/2022,10/06/2022,28/02/2022,2,0.235294118
+MA_22,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,4,44,,28/02/2022,11/04/2022,13/06/2022,28/02/2022,0.8,0.296296296
+MA_22,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,271,,10/01/2022,11/04/2022,07/06/2022,10/01/2022,2.7,0.184931507
+MA_22,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,272,,10/01/2022,11/04/2022,30/05/2022,10/01/2022,3.1,0.154228856
+MA_22,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,494,,10/01/2022,11/04/2022,30/05/2022,10/01/2022,3.7,0.16017316
+MA_22,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,495,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,3.3,0.158653846
+MA_22,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,50,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,4.5,0.221674877
+MA_22,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,51,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,4.9,0.182835821
+MA_22,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,497,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,6,0.171428571
+MA_22,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,498,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,4.8,0.192771084
+MA_22,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,499,,17/01/2022,11/04/2022,23/06/2022,17/01/2022,2.3,0.198275862
+MA_22,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,500,,17/01/2022,11/04/2022,23/06/2022,17/01/2022,2.1,0.221052632
+MA_22,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,725,,17/01/2022,11/04/2022,30/05/2022,17/01/2022,3.3,0.229166667
+MA_22,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,726,,17/01/2022,11/04/2022,30/05/2022,17/01/2022,1.7,0.202380952
+MA_22,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,1,60,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,1.8,0.151260504
+MA_22,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,2,729,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,2.2,0.174603175
+MA_22,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,3,730,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,1.7,0.157407407
+MA_22,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,4,731,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,1.8,0.173076923
+MA_22,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,61,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,1.5,0.263157895
+MA_22,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,62,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1.2,0.444444444
+MA_22,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,63,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,1,0.238095238
+MA_22,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,64,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,1.4,0.368421053
+MA_22,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,290,,10/01/2022,11/04/2022,28/04/2022,10/01/2022,0.9,0.333333333
+MA_22,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,291,,10/01/2022,11/04/2022,30/04/2022,10/01/2022,1.2,0.255319149
+MA_22,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,737,,10/01/2022,11/04/2022,28/04/2022,10/01/2022,1.3,0.282608696
+MA_22,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,738,,10/01/2022,11/04/2022,28/04/2022,10/01/2022,2,0.253164557
+MA_22,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,295,,10/01/2022,11/04/2022,28/04/2022,10/01/2022,0.5,0.178571429
+MA_22,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,296,,10/01/2022,11/04/2022,03/05/2022,10/01/2022,0.2,0.181818182
+MA_22,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,517,,10/01/2022,11/04/2022,30/04/2022,10/01/2022,0.6,0.1875
+MA_22,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,518,,10/01/2022,11/04/2022,30/04/2022,10/01/2022,0.4,0.166666667
+MA_22,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,1,73,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,1.2,0.244897959
+MA_22,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,2,74,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,1.4,0.181818182
+MA_22,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,3,75,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,1.8,0.2
+MA_22,exp1,Hfle_14361,Hordeum flexuosum,NGB14361,2,2plus,Hordeum,PerHord,Hfle,P,CAP,ed73,4,76,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,2.1,0.172131148
+MA_22,exp1,Hfle_7290,Hordeum flexuosum,NGB7290,1,excld,Hordeum,PerHord,Hfle,P,CAP,ed73,1,521,,17/01/2022,11/04/2022,30/05/2022,17/01/2022,1.2,0.169014085
+MA_22,exp1,Hfle_7290,Hordeum flexuosum,NGB7290,1,excld,Hordeum,PerHord,Hfle,P,CAP,ed73,2,522,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1.4,0.229508197
+MA_22,exp1,Hfle_7290,Hordeum flexuosum,NGB7290,1,excld,Hordeum,PerHord,Hfle,P,CAP,ed73,3,523,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1.1,0.189655172
+MA_22,exp1,Hfle_7290,Hordeum flexuosum,NGB7290,1,excld,Hordeum,PerHord,Hfle,P,CAP,ed73,4,524,,17/01/2022,11/04/2022,30/05/2022,17/01/2022,0.5,0.161290323
+MA_22,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,308,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,2,0.350877193
+MA_22,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,753,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,2.9,0.278846154
+MA_22,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,754,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,2.7,0.310344828
+MA_22,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,755,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,2.6,0.371428571
+MA_22,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,85,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,3.1,0.274336283
+MA_22,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,86,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,3.1,0.260504202
+MA_22,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,87,,07/01/2022,11/04/2022,22/04/2022,07/01/2022,2.2,0.278481013
+MA_22,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,311,,07/01/2022,11/04/2022,28/04/2022,07/01/2022,2.4,0.269662921
+MA_22,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,89,,07/01/2022,11/04/2022,28/04/2022,07/01/2022,NA,NA
+MA_22,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,91,,07/01/2022,11/04/2022,28/04/2022,07/01/2022,NA,NA
+MA_22,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,92,,07/01/2022,11/04/2022,30/04/2022,07/01/2022,NA,NA
+MA_22,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,314,,07/01/2022,11/04/2022,28/04/2022,07/01/2022,NA,NA
+MA_22,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,1,137,,17/01/2022,11/04/2022,07/05/2022,17/01/2022,12.8,0.212624585
+MA_22,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,2,138,,17/01/2022,11/04/2022,07/05/2022,17/01/2022,9.3,0.202173913
+MA_22,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,3,139,,17/01/2022,11/04/2022,07/05/2022,17/01/2022,8.5,0.220207254
+MA_22,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,4,361,,17/01/2022,11/04/2022,07/05/2022,17/01/2022,9.4,0.190669371
+MA_22,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,97,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,6.9,0.194915254
+MA_22,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,98,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,6.4,0.17679558
+MA_22,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,99,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,6,0.176470588
+MA_22,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,100,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,4,0.184331797
+MA_22,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,327,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,1.1,0.239130435
+MA_22,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,328,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,1.6,0.262295082
+MA_22,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,773,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,1,0.23255814
+MA_22,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,774,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,1.6,0.222222222
+MA_22,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,330,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,1.6,0.271186441
+MA_22,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,331,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,1.3,0.619047619
+MA_22,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,332,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,2,0.3125
+MA_22,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,778,,10/01/2022,11/04/2022,07/05/2022,10/01/2022,2.3,0.261363636
+MA_22,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,111,,21/02/2022,11/04/2022,27/05/2022,21/02/2022,0.8,0.170212766
+MA_22,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,112,,21/02/2022,11/04/2022,27/05/2022,21/02/2022,0.7,0.189189189
+MA_22,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,557,,21/02/2022,11/04/2022,27/05/2022,21/02/2022,0.6,0.333333333
+MA_22,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,560,,21/02/2022,11/04/2022,27/05/2022,21/02/2022,0.9,0.166666667
+MA_22,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,1,113,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,12.1,0.256900212
+MA_22,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,2,114,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,17.3,0.204491726
+MA_22,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,3,116,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,12,0.219378428
+MA_22,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,4,134,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,18.2,0.199561404
+MA_22,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,117,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,1.6,0.216216216
+MA_22,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,117,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,1.6,0.177777778
+MA_22,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,118,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,2.1,0.159090909
+MA_22,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,119,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,0.8,0.150943396
+MA_22,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,565,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,0.7,0.28
+MA_22,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,345,,07/01/2022,11/04/2022,07/05/2022,07/01/2022,0.8,0.25
+MA_22,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,346,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,0.9,0.310344828
+MA_22,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,347,,07/01/2022,11/04/2022,03/05/2022,07/01/2022,1.2,0.292682927
+MA_22,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,348,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,1.3,0.26
+MA_22,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,793,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,1,0.25
+MA_22,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,794,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,1,0.256410256
+MA_22,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,795,,17/01/2022,11/04/2022,03/05/2022,17/01/2022,0.9,0.28125
+MA_22,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,1,577,,23/02/2022,11/04/2022,27/06/2022,23/02/2022,0.7,0.25
+MA_22,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,2,578,,23/02/2022,11/04/2022,23/06/2022,23/02/2022,0.9,0.176470588
+MA_22,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,3,579,,23/02/2022,11/04/2022,23/06/2022,23/02/2022,1.1,0.171875
+MA_22,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,4,580,,23/02/2022,11/04/2022,20/06/2022,23/02/2022,0.5,0.192307692
+MA_22,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,1,153,,17/01/2022,11/04/2022,25/04/2022,17/01/2022,15.8,0.265993266
+MA_22,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,2,414,,17/01/2022,11/04/2022,23/04/2022,17/01/2022,11.2,0.281407035
+MA_22,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,3,416,,17/01/2022,11/04/2022,23/04/2022,17/01/2022,24.3,0.193779904
+MA_22,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,4,861,,17/01/2022,11/04/2022,23/04/2022,17/01/2022,25.3,0.205523964
+MA_22,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,1,863,,17/01/2022,11/04/2022,15/05/2022,17/01/2022,4.5,0.348837209
+MA_22,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,2,316,,17/01/2022,11/04/2022,15/05/2022,17/01/2022,7.2,0.290322581
+MA_22,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,3,317,,17/01/2022,11/04/2022,20/05/2022,17/01/2022,4,0.322580645
+MA_22,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,4,318,,17/01/2022,11/04/2022,20/05/2022,17/01/2022,4.4,0.293333333
+MA_22,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,365,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,1.8,0.233766234
+MA_22,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,367,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,0.6,0.162162162
+MA_22,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,813,,17/01/2022,11/04/2022,27/05/2022,17/01/2022,1.7,0.274193548
+MA_22,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,815,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,1,0.263157895
+MA_22,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,145,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,NA,NA
+MA_22,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,146,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,NA,NA
+MA_22,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,148,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,NA,NA
+MA_22,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,369,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,NA,NA
+MA_22,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,370,,17/01/2022,11/04/2022,14/05/2022,17/01/2022,1.4,0.2
+MA_22,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,371,,17/01/2022,11/04/2022,20/05/2022,17/01/2022,2.2,0.229166667
+MA_22,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,151,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,3.4,0.236111111
+MA_22,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,152,,17/01/2022,11/04/2022,09/05/2022,17/01/2022,1.4,0.212121212
+MA_22,exp1,Hpat_90365,Hordeum patagonicum spp. patagonicum,NGB90365,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,1,153,,17/01/2022,11/04/2022,15/07/2022,28/02/2022,0.01,0.142857143
+MA_22,exp1,Hpat_90365,Hordeum patagonicum spp. patagonicum,NGB90365,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,2,154,,17/01/2022,11/04/2022,08/07/2022,28/02/2022,0.2,0.153846154
+MA_22,exp1,Hpat_90365,Hordeum patagonicum spp. patagonicum,NGB90365,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,3,155,,17/01/2022,11/04/2022,08/07/2022,28/02/2022,0.2,0.2
+MA_22,exp1,Hpat_90365,Hordeum patagonicum spp. patagonicum,NGB90365,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,4,156,,17/01/2022,11/04/2022,12/07/2022,28/02/2022,0.3,0.2
+MA_22,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,382,,10/01/2022,11/04/2022,27/06/2022,10/01/2022,0.9,0.243243243
+MA_22,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,383,,10/01/2022,11/04/2022,23/06/2022,10/01/2022,0.7,0.411764706
+MA_22,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,829,,10/01/2022,11/04/2022,13/06/2022,10/01/2022,0.5,0.161290323
+MA_22,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,831,,10/01/2022,11/04/2022,20/06/2022,10/01/2022,0.5,0.357142857
+MA_22,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,161,,17/01/2022,11/04/2022,30/05/2022,17/01/2022,0.6,0.117647059
+MA_22,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,163,,17/01/2022,11/04/2022,07/06/2022,17/01/2022,0.2,0.111111111
+MA_22,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,164,,17/01/2022,11/04/2022,07/06/2022,17/01/2022,0.2,0.166666667
+MA_22,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,833,,17/01/2022,11/04/2022,13/06/2022,17/01/2022,0.3,0.157894737
+MA_22,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,165,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,9.6,0.17877095
+MA_22,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,167,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,7.9,0.165618449
+MA_22,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,168,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,9.5,0.187007874
+MA_22,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,613,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,8.8,0.139461173
+MA_22,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,170,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,3.4,0.153153153
+MA_22,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,171,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,2.6,0.169934641
+MA_22,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,172,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,2.2,0.154929577
+MA_22,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,841,,07/01/2022,11/04/2022,09/05/2022,07/01/2022,3.2,0.140350877
+MA_22,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,398,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,7.7,0.225806452
+MA_22,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,399,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,7.1,0.190348525
+MA_22,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,400,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,6.4,0.169761273
+MA_22,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,621,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,5.6,0.162318841
+MA_22,exp1,Hros_6891,Hordeum  roshevitzii,NGB6891,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,1,625,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,3.6,0.290322581
+MA_22,exp1,Hros_6891,Hordeum  roshevitzii,NGB6891,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,2,626,,10/01/2022,11/04/2022,15/05/2022,10/01/2022,2.7,0.264705882
+MA_22,exp1,Hros_6891,Hordeum  roshevitzii,NGB6891,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,3,627,,10/01/2022,11/04/2022,15/05/2022,10/01/2022,5,0.264550265
+MA_22,exp1,Hros_6891,Hordeum  roshevitzii,NGB6891,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,4,628,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,2.9,0.268518519
+MA_22,exp1,Hros_6892,Hordeum  roshevitzii,NGB6892,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,1,181,,10/01/2022,11/04/2022,23/05/2022,10/01/2022,5.3,0.269035533
+MA_22,exp1,Hros_6892,Hordeum  roshevitzii,NGB6892,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,2,182,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,3,0.275229358
+MA_22,exp1,Hros_6892,Hordeum  roshevitzii,NGB6892,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,3,629,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,0.8,0.210526316
+MA_22,exp1,Hros_6892,Hordeum  roshevitzii,NGB6892,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,4,632,,10/01/2022,11/04/2022,20/05/2022,10/01/2022,1.2,0.285714286
+MA_22,exp1,Hros_90391,Hordeum  roshevitzii,NGB90391,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,1,185,,10/01/2022,11/04/2022,20/06/2022,10/01/2022,5.6,0.234309623
+MA_22,exp1,Hros_90391,Hordeum  roshevitzii,NGB90391,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,2,186,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,5.1,0.267015707
+MA_22,exp1,Hros_90391,Hordeum  roshevitzii,NGB90391,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,3,187,,10/01/2022,11/04/2022,10/06/2022,10/01/2022,4.6,0.277108434
+MA_22,exp1,Hros_90391,Hordeum  roshevitzii,NGB90391,1,excld,Hordeum,PerHord,Hros,P,CA,ed73,4,188,,10/01/2022,11/04/2022,13/06/2022,10/01/2022,9,0.174418605
+MA_22,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,1,189,,23/02/2022,11/04/2022,17/06/2022,23/02/2022,1,0.23255814
+MA_22,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,2,190,,23/02/2022,11/04/2022,17/06/2022,23/02/2022,0.7,0.166666667
+MA_22,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,3,191,,23/02/2022,11/04/2022,23/06/2022,23/02/2022,1,0.238095238
+MA_22,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,4,192,,23/02/2022,11/04/2022,23/06/2022,23/02/2022,1.1,0.2
+MA_22,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,641,,17/01/2022,11/04/2022,21/04/2022,17/01/2022,9.1,0.206818182
+MA_22,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,642,,17/01/2022,11/04/2022,26/04/2022,17/01/2022,7.2,0.184143223
+MA_22,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,643,,17/01/2022,11/04/2022,28/04/2022,17/01/2022,20.3,0.207778915
+MA_22,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,644,,17/01/2022,11/04/2022,23/04/2022,17/01/2022,15.9,0.228120516
+MA_22,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,645,,17/01/2022,11/04/2022,19/04/2022,17/01/2022,12,0.187207488
+MA_22,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,646,,17/01/2022,11/04/2022,19/04/2022,17/01/2022,16.8,0.194669757
+MA_22,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,647,,17/01/2022,11/04/2022,19/04/2022,17/01/2022,15.6,0.184615385
+MA_22,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,648,,17/01/2022,11/04/2022,19/04/2022,17/01/2022,11,0.241758242
+MA_22,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,425,,07/01/2022,11/04/2022,23/04/2022,07/01/2022,8.5,0.265625
+MA_22,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,426,,07/01/2022,11/04/2022,23/04/2022,07/01/2022,6.7,0.274590164
+MA_22,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,428,,07/01/2022,11/04/2022,23/04/2022,07/01/2022,6,0.256410256
+MA_22,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,873,,07/01/2022,11/04/2022,23/04/2022,07/01/2022,5.6,0.265402844
+MA_22,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,430,,07/01/2022,11/04/2022,26/04/2022,07/01/2022,11.5,0.373376623
+MA_22,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,431,,07/01/2022,11/04/2022,28/04/2022,07/01/2022,13.5,0.55785124
+MA_22,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,432,,07/01/2022,11/04/2022,28/04/2022,07/01/2022,12.3,0.328877005
+MA_22,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,653,,07/01/2022,11/04/2022,25/04/2022,07/01/2022,15,0.557620818
+MA_22,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,433,,10/01/2022,11/04/2022,15/05/2022,10/01/2022,4.2,0.186666667
+MA_22,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,434,,10/01/2022,11/04/2022,15/05/2022,10/01/2022,5.3,0.203065134
+MA_22,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,435,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,6.4,0.183381089
+MA_22,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,436,,10/01/2022,11/04/2022,14/05/2022,10/01/2022,3.2,0.170212766
+MA_22,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,437,,07/01/2022,11/04/2022,14/05/2022,07/01/2022,4.1,0.193396226
+MA_22,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,439,,07/01/2022,11/04/2022,14/05/2022,07/01/2022,4.8,0.1875
+MA_22,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,885,,07/01/2022,11/04/2022,14/05/2022,07/01/2022,4.9,0.194444444
+MA_22,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,887,,07/01/2022,11/04/2022,14/05/2022,07/01/2022,5,0.181818182
+MA_22,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,442,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,5.1,0.161392405
+MA_22,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,442,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,4,0.176211454
+MA_22,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,443,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,1.2,0.100840336
+MA_22,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,889,,10/01/2022,11/04/2022,09/05/2022,10/01/2022,1.3,0.087837838
+MA_22,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,892,,17/01/2022,11/04/2022,27/05/2022,17/01/2022,5.3,0.218106996
+MA_22,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,446,,17/01/2022,11/04/2022,27/05/2022,17/01/2022,6.6,0.17414248
+MA_22,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,447,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,8.2,0.16872428
+MA_22,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,448,,17/01/2022,11/04/2022,23/05/2022,17/01/2022,7.3,0.16937355
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,1,897 (17),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,2,898 (17),,10/01/2022,11/04/2022,20/05/2022,10/01/2022,,
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,3,899 (17),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,4,900 (17),,10/01/2022,11/04/2022,20/05/2022,10/01/2022,,
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,1,901 (18),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,2,902 (18),,10/01/2022,11/04/2022,30/04/2022,10/01/2022,,
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,3,903 (18),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,4,904 (18),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,1,905 (19),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,2,906 (19),,10/01/2022,11/04/2022,03/05/2022,10/01/2022,,
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,3,907 (19),,10/01/2022,11/04/2022,30/04/2022,10/01/2022,,
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,4,908 (19),,10/01/2022,11/04/2022,30/04/2022,10/01/2022,,
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,1,909 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,2,910 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,3,911 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,4,912 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,1,913 (25),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,2,914 (25),,07/01/2022,11/04/2022,07/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,3,915 (25),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,4,916 (25),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,1,1221 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,2,1222 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,3,1223 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,4,1224 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,1,921 (74),,17/01/2022,11/04/2022,25/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,2,922 (74),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,3,923 (74),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,4,924 (74),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,1,1081 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,2,1082 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,3,1083 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,4,1084 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,1,1087 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,2,1088 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,3,1237 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,4,1238 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,1,939 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,2,940 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,3,1089 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,4,1090 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,941 (80),,17/01/2022,11/04/2022,21/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,942 (80),,17/01/2022,11/04/2022,26/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,943 (80),,17/01/2022,11/04/2022,28/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,944 (80),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,945 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,946 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,947 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,948 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,949 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,950 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,951 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,952 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,953 (79),,07/01/2022,11/04/2022,26/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,954 (79),,07/01/2022,11/04/2022,28/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,955 (79),,07/01/2022,11/04/2022,28/04/2022,07/01/2022,,
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,956 (79),,07/01/2022,11/04/2022,25/04/2022,07/01/2022,,
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,957 (70),,10/01/2022,11/04/2022,15/05/2022,10/01/2022,,
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,958 (70),,10/01/2022,11/04/2022,15/05/2022,10/01/2022,,
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,959 (70),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,960 (70),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,1113 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,1114 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,1115 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,1116 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,965 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,966 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,967 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,968 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,969 (89),,17/01/2022,11/04/2022,27/05/2022,17/01/2022,,
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,970 (89),,17/01/2022,11/04/2022,27/05/2022,17/01/2022,,
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,971 (89),,17/01/2022,11/04/2022,23/05/2022,17/01/2022,,
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,972 (89),,17/01/2022,11/04/2022,23/05/2022,17/01/2022,,
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,1,973 (17),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,2,974 (17),,10/01/2022,11/04/2022,20/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,3,975 (17),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,4,976 (17),,10/01/2022,11/04/2022,20/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,977 (18),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,978 (18),,10/01/2022,11/04/2022,30/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,979 (18),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,980 (18),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,981 (19),,10/01/2022,11/04/2022,28/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,982 (19),,10/01/2022,11/04/2022,03/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,983 (19),,10/01/2022,11/04/2022,30/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,984 (19),,10/01/2022,11/04/2022,30/04/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,985 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,986 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,987 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,988 (26),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,989 (25),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,990 (25),,07/01/2022,11/04/2022,07/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,991 (25),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,992 (25),,07/01/2022,11/04/2022,03/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,993 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,994 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,995 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,996 (28),,17/01/2022,11/04/2022,03/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,1,997 (74),,17/01/2022,11/04/2022,25/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,2,997 (74),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,3,997 (74),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,4,997 (74),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,1005 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,1006 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,1007 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,1008 (61),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,1009 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,1010 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,1011 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,1012 (65),,07/01/2022,11/04/2022,09/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,1013 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,1014 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,1015 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,1016 (63),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1169 (80),,17/01/2022,11/04/2022,21/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1170 (80),,17/01/2022,11/04/2022,26/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1171 (80),,17/01/2022,11/04/2022,28/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1172 (80),,17/01/2022,11/04/2022,23/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1325 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1326 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1327 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1328 (87),,17/01/2022,11/04/2022,19/04/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1177 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1178 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1179 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1180 (78),,07/01/2022,11/04/2022,23/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1181 (79),,07/01/2022,11/04/2022,26/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1182 (79),,07/01/2022,11/04/2022,28/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1183 (79),,07/01/2022,11/04/2022,28/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1184 (79),,07/01/2022,11/04/2022,25/04/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,1033 (70),,10/01/2022,11/04/2022,15/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,1034 (70),,10/01/2022,11/04/2022,15/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,1035 (70),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,1036 (70),,10/01/2022,11/04/2022,14/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,1037 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,1038 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,1039 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,1040 (69),,07/01/2022,11/04/2022,14/05/2022,07/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,1041 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,1042 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,1043 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,1044 (72),,10/01/2022,11/04/2022,09/05/2022,10/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,1045 (89),,17/01/2022,11/04/2022,27/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,1046 (89),,17/01/2022,11/04/2022,27/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,1047 (89),,17/01/2022,11/04/2022,23/05/2022,17/01/2022,,extract_ed73_exp1
+MA_22,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,1048 (89),,17/01/2022,11/04/2022,23/05/2022,17/01/2022,,extract_ed73_exp1
+MA_23,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,1,473,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,3.5,0.321100917
+MA_23,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,2,474,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,6.9,0.3
+MA_23,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,3,475,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,5.5,0.287958115
+MA_23,exp1,Hbog_8519,Hordeum bogdanii,NGB8519,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,4,476,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,3.8,0.358490566
+MA_23,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,1,481,,09/01/2023,14/04/2023,07/06/2023,09/01/2023,3.8,0.294573643
+MA_23,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,2,482,,09/01/2023,14/04/2023,09/06/2023,09/01/2023,9.7,0.265027322
+MA_23,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,3,483,,09/01/2023,14/04/2023,07/06/2023,09/01/2023,4.8,0.243654822
+MA_23,exp1,Hbog_90005,Hordeum bogdanii,NGB90005,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,4,484,,09/01/2023,14/04/2023,10/06/2023,09/01/2023,5.8,0.271028037
+MA_23,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,1,489,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8.5,0.216284987
+MA_23,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,2,490,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.7,0.225806452
+MA_23,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,3,491,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8.8,0.229166667
+MA_23,exp1,Hbog_90046,Hordeum bogdanii,NGB90046,2,2plus,Hordeum,PerHord,Hbog,P,CA,ed73,4,492,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.8,0.209115282
+MA_23,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,461,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,1.9,0.240506329
+MA_23,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,462,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,3.6,0.258992806
+MA_23,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,463,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,3.2,0.25
+MA_23,exp1,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,464,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,2,0.23255814
+MA_23,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,485,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.6,0.220338983
+MA_23,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,486,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.6,0.198473282
+MA_23,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,487,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,1.7,0.195402299
+MA_23,exp1,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,2,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,488,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,3.3,0.195266272
+MA_23,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,1,517,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,2.5,0.255102041
+MA_23,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,2,518,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,0.9,0.391304348
+MA_23,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,3,519,,06/01/2023,14/04/2023,23/05/2023,06/01/2023,2.7,0.27
+MA_23,exp1,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,3,2plus,Hordeum,PerHord,Hbra,P,NoA,ed73,4,520,,06/01/2023,14/04/2023,24/05/2023,06/01/2023,0.9,0.333333333
+MA_23,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,501,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,8.8,0.417061611
+MA_23,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,502,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,8.9,0.282539683
+MA_23,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,503,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,7.6,0.28358209
+MA_23,exp1,Hchi_90118,Hordeum chilense,NGB90118,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,504,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,3.3,0.286956522
+MA_23,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,505,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.8,0.486486486
+MA_23,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,506,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.8,0.45
+MA_23,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,507,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,2.2,0.379310345
+MA_23,exp1,Hchi_90119,Hordeum chilense,NGB90119,3,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,508,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2.2,0.379310345
+MA_23,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,1,425,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.9,0.269406393
+MA_23,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,2,426,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,5.6,0.29015544
+MA_23,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,3,427,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.4,0.273291925
+MA_23,exp1,Hchi_972,Hordeum chilense,GRA972,2,2plus,Hordeum,PerHord,Hchi,P,CAP,ed73,4,428,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.4,0.214285714
+MA_23,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,1,421,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,5.7,0.242553191
+MA_23,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,2,422,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,1.7,0.236111111
+MA_23,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,3,423,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,2.4,0.228571429
+MA_23,exp1,Hcom_1204,Hordeum comosum,GRA1204,2,2plus,Hordeum,PerHord,Hcom,P,PG,ed73,4,424,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,2,0.21978022
+MA_23,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,433,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,6.5,0.195195195
+MA_23,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,434,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5.3,0.20703125
+MA_23,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,435,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.8,0.231884058
+MA_23,exp1,Hcor_6453,Hordeum cordobense,NGB6453,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,436,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,5.5,0.183946488
+MA_23,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,437,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5.2,0.183098592
+MA_23,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,438,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,6.3,0.2
+MA_23,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,439,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5.4,0.174757282
+MA_23,exp1,Hcor_6454,Hordeum cordobense,NGB6454,3,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,440,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.5,0.210280374
+MA_23,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,1,493,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,2.8,0.264150943
+MA_23,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,2,494,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.1,0.252669039
+MA_23,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,3,495,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8.5,0.198135198
+MA_23,exp1,Hcor_90056,Hordeum cordobense,NGB90056,2,2plus,Hordeum,PerHord,Hcor,P,CAP,ed73,4,496,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.6,0.208144796
+MA_23,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,1,93,,09/01/2023,14/04/2023,27/05/2023,09/01/2023,2.5,0.172413793
+MA_23,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,2,94,,09/01/2023,14/04/2023,27/05/2023,09/01/2023,1.8,0.133333333
+MA_23,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,3,95,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2.2,0.150684932
+MA_23,exp1,Here_6816,Hordeum erectifolium,NGB6816,3,2plus,Hordeum,PerHord,Here,P,CAP,ed73,4,96,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2,0.153846154
+MA_23,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,477,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,0.9,0.132352941
+MA_23,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,478,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.2,0.107142857
+MA_23,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,479,,09/01/2023,14/04/2023,16/05/2023,09/01/2023,0.9,0.136363636
+MA_23,exp1,Heuc_8535,Hordeum euclaston,NGB98535,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,480,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,0.9,0.136363636
+MA_23,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,521,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,0.7,0.102941176
+MA_23,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,522,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.3,0.147727273
+MA_23,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,523,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.3,0.142857143
+MA_23,exp1,Heuc_90233,Hordeum euclaston,NGB90233,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,524,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1,0.151515152
+MA_23,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,529,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.6,0.375
+MA_23,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,530,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.7,0.304347826
+MA_23,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,531,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.9,0.3
+MA_23,exp1,Heuc_90342,Hordeum euclaston,NGB90342,3,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,532,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.6,0.285714286
+MA_23,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,429,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.4,0.166666667
+MA_23,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,430,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.5,0.192307692
+MA_23,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,431,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.4,0.148148148
+MA_23,exp1,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,432,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.6,0.206896552
+MA_23,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,417,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.1,0.215686275
+MA_23,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,418,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.9,0.25
+MA_23,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,419,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.9,0.1875
+MA_23,exp1,Hint_15676,Hordeum intercedens,NGB15676,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,420,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.3,0.206349206
+MA_23,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,441,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,0.9,0.243243243
+MA_23,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,442,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,1.4,0.225806452
+MA_23,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,443,,06/01/2023,14/04/2023,19/05/2023,06/01/2023,1,0.243902439
+MA_23,exp1,Hint_6474,Hordeum intercedens,NGB6474,3,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,444,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,0.9,0.219512195
+MA_23,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,445,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,4.9,0.25388601
+MA_23,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,446,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,4.6,0.304635762
+MA_23,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,447,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,5.5,0.308988764
+MA_23,exp1,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,448,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,5.3,0.271794872
+MA_23,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,469,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.1,0.2
+MA_23,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,470,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.3,0.26
+MA_23,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,471,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.7,0.215189873
+MA_23,exp1,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,2,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,472,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,2.4,0.260869565
+MA_23,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,525,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.7,0.425
+MA_23,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,526,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,2.3,0.255555556
+MA_23,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,527,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.5,0.454545455
+MA_23,exp1,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,3,2plus,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,528,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,3.3,0.282051282
+MA_23,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,1,401,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,6.1,0.36746988
+MA_23,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,2,402,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,1.8,0.529411765
+MA_23,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,3,403,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,1.9,0.287878788
+MA_23,exp1,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,2,2plus,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,4,404,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,3,0.46875
+MA_23,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,449,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.6,0.173333333
+MA_23,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,450,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3.6,0.166666667
+MA_23,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,451,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3.9,0.2
+MA_23,exp1,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,3,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,452,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4,0.147601476
+MA_23,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,453,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.7,0.162650602
+MA_23,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,454,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3,0.188679245
+MA_23,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,455,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.7,0.181208054
+MA_23,exp1,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,456,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,2.5,0.201612903
+MA_23,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,457,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.3,0.302325581
+MA_23,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,458,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.2,0.315789474
+MA_23,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,459,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1,0.285714286
+MA_23,exp1,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,2,2plus,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,460,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.3,0.333333333
+MA_23,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,77,,11/01/2023,14/04/2023,26/05/2023,11/01/2023,3.1,0.219858156
+MA_23,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,78,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,1.9,0.152
+MA_23,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,79,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,4.1,0.21025641
+MA_23,exp1,Hmut_6545,Hordeum muticum,NGB6545,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,80,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,2.9,0.252173913
+MA_23,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,81,,11/01/2023,14/04/2023,03/06/2023,11/01/2023,1,0.27027027
+MA_23,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,82,,11/01/2023,14/04/2023,31/05/2023,11/01/2023,0.5,0.277777778
+MA_23,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,83,,11/01/2023,14/04/2023,31/05/2023,11/01/2023,3.6,0.214285714
+MA_23,exp1,Hmut_6547,Hordeum muticum,NGB6547,2,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,84,,11/01/2023,14/04/2023,05/06/2023,11/01/2023,1.7,0.207317073
+MA_23,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,1,533,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,1.7,0.25
+MA_23,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,2,534,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,1.6,0.258064516
+MA_23,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,3,535,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,1.7,0.288135593
+MA_23,exp1,Hmut_90357,Hordeum muticum,NGB90357,3,2plus,Hordeum,PerHord,Hmut,P,CAP,ed73,4,536,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,1.2,0.25
+MA_23,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,1,65,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.7,0.102941176
+MA_23,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,2,66,,09/01/2023,14/04/2023,04/07/2023,09/01/2023,0.8,0.111111111
+MA_23,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,3,67,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.6,0.101694915
+MA_23,exp1,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,4,68,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,1.4,0.215384615
+MA_23,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,1,73,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.6,0.162162162
+MA_23,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,2,74,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.9,0.176470588
+MA_23,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,3,75,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.5,0.172413793
+MA_23,exp1,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,2,2plus,Hordeum,PerHord,Hpat,P,PG,ed73,4,76,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,1,0.192307692
+MA_23,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,69,,09/01/2023,14/04/2023,28/05/2023,09/01/2023,1.7,0.197674419
+MA_23,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,70,,09/01/2023,14/04/2023,28/05/2023,09/01/2023,1.4,0.168674699
+MA_23,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,71,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.5,0.178571429
+MA_23,exp1,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,2,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,72,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.3,0.175675676
+MA_23,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,85,,09/01/2023,14/04/2023,16/06/2023,09/01/2023,1,0.217391304
+MA_23,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,86,,09/01/2023,14/04/2023,07/07/2023,09/01/2023,0.3,0.166666667
+MA_23,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,87,,09/01/2023,14/04/2023,14/06/2023,09/01/2023,0.8,0.228571429
+MA_23,exp1,Hpub_6576,Hordeum pubiflorum,NGB6576,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,88,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.8,0.228571429
+MA_23,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,1,89,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,0.7,0.28
+MA_23,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,2,90,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,0.5,0.208333333
+MA_23,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,3,91,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,0.6,0.24
+MA_23,exp1,Hpub_6583,Hordeum pubiflorum,NGB6583,3,2plus,Hordeum,PerHord,Hpub,P,PG,ed73,4,92,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.3,0.2
+MA_23,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,413,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.9,0.222641509
+MA_23,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,414,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.6,0.201754386
+MA_23,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,415,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.8,0.188235294
+MA_23,exp1,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,416,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,8.1,0.237536657
+MA_23,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,465,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.4,0.184100418
+MA_23,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,466,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.5,0.1875
+MA_23,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,467,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5,0.221238938
+MA_23,exp1,Hpus_6888,Hordeum pusillum,NGB6888,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,468,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3,0.170454545
+MA_23,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,509,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.5,0.160098522
+MA_23,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,510,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,7.3,0.194666667
+MA_23,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,511,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,6.1,0.190031153
+MA_23,exp1,Hpus_90148,Hordeum pusillum,NGB90148,3,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,512,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.4,0.258373206
+MA_23,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,405,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,5.9,0.305699482
+MA_23,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,406,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,6.1,0.303482587
+MA_23,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,407,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,5.1,0.278688525
+MA_23,exp1,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,408,,10/01/2023,14/04/2023,03/06/2023,10/01/2023,8.4,0.260869565
+MA_23,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,409,,10/01/2023,14/04/2023,28/05/2023,10/01/2023,3.9,0.186602871
+MA_23,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,410,,10/01/2023,14/04/2023,29/05/2023,10/01/2023,4.1,0.193396226
+MA_23,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,411,,10/01/2023,14/04/2023,26/05/2023,10/01/2023,6.2,0.167115903
+MA_23,exp1,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,412,,10/01/2023,14/04/2023,29/05/2023,10/01/2023,4.9,0.223744292
+MA_23,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,497,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.4,0.361702128
+MA_23,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,498,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.1,0.191823899
+MA_23,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,499,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,5.4,0.262135922
+MA_23,exp1,Hste_90070,Hordeum stenostachys,NGB90070,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,500,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.8,0.368932039
+MA_23,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,513,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.7,0.221122112
+MA_23,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,514,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.1,0.242857143
+MA_23,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,515,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.6,0.266129032
+MA_23,exp1,Hste_90152,Hordeum stenostachys,NGB90152,3,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,516,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.4,0.248847926
+MA_23,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1125,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,4.8,0.163822526
+MA_23,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1126,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,4.3,0.166666667
+MA_23,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1127,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,4.8,0.164383562
+MA_23,exp1,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1128,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,7.2,0.155844156
+MA_23,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1129,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,9.5,0.152979066
+MA_23,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1130,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,9.4,0.138235294
+MA_23,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1131,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,7.1,0.128158845
+MA_23,exp1,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1132,,05/01/2023,14/04/2023,04/05/2023,05/01/2023,11.7,0.214285714
+MA_23,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1133,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4.9,0.178181818
+MA_23,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1134,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,5.7,0.167155425
+MA_23,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1135,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,6.1,0.1747851
+MA_23,exp1,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1136,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,7.7,0.212121212
+MA_23,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1137,,05/01/2023,14/04/2023,13/05/2023,05/01/2023,5.1,0.177083333
+MA_23,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1138,,05/01/2023,14/04/2023,13/05/2023,05/01/2023,5.4,0.151685393
+MA_23,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1139,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,6.9,0.172069825
+MA_23,exp1,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,3,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1140,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,8.9,0.185803758
+MA_23,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,1,1121,,05/01/2023,14/04/2023,31/05/2023,05/01/2023,6.3,0.342391304
+MA_23,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,2,1122,,05/01/2023,14/04/2023,26/05/2023,05/01/2023,2.4,0.363636364
+MA_23,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,3,1123,,05/01/2023,14/04/2023,23/05/2023,05/01/2023,7.8,0.345132743
+MA_23,exp1,Hvul_GP,Hordeum vulgare L.,Golden Promise,2,2plus,Hordeum,Cultivated,Hgpr,A,EL,ed73,4,1124,,05/01/2023,14/04/2023,23/05/2023,05/01/2023,4.3,0.341269841
+MA_23,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,1,1141,,05/01/2023,14/04/2023,17/05/2023,05/01/2023,5.4,0.350649351
+MA_23,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,2,1142,,05/01/2023,14/04/2023,19/05/2023,05/01/2023,5.6,0.309392265
+MA_23,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,3,1143,,05/01/2023,14/04/2023,19/05/2023,05/01/2023,3.4,0.295652174
+MA_23,exp1,Hvul_Igri,Hordeum vulgare L.,Igri,2,2plus,Hordeum,Cultivated,Higr,A,EL,ed73,4,1144,,05/01/2023,14/04/2023,17/05/2023,05/01/2023,3.4,0.295652174
+MA_23,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,1,1145,,09/01/2023,14/04/2023,16/05/2023,09/01/2023,8.5,0.162835249
+MA_23,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,2,1146,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,9.1,0.157439446
+MA_23,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,3,1147,,09/01/2023,14/04/2023,18/05/2023,09/01/2023,8.3,0.375565611
+MA_23,exp1,Hvul_Morex,Hordeum vulgare L.,Morex,3,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,4,1148,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,8.6,0.315018315
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,1,473,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,3.5,0.321100917
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,2,474,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,6.9,0.3
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,3,475,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,5.5,0.287958115
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,4,476,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,3.8,0.358490566
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,1,481,,09/01/2023,14/04/2023,07/06/2023,09/01/2023,3.8,0.294573643
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,2,482,,09/01/2023,14/04/2023,09/06/2023,09/01/2023,9.7,0.265027322
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,3,483,,09/01/2023,14/04/2023,07/06/2023,09/01/2023,4.8,0.243654822
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,4,484,,09/01/2023,14/04/2023,10/06/2023,09/01/2023,5.8,0.271028037
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,1,489,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8.5,0.216284987
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,2,490,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.7,0.225806452
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,3,491,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8.8,0.229166667
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,ed73,4,492,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.8,0.209115282
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,1,461,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,1.9,0.240506329
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,2,462,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,3.6,0.258992806
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,3,463,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,3.2,0.25
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,4,464,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,2,0.23255814
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,1,485,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.6,0.220338983
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,2,486,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.6,0.198473282
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,3,487,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,1.7,0.195402299
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,4,488,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,3.3,0.195266272
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,1,517,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,2.5,0.255102041
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,2,518,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,0.9,0.391304348
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,3,519,,06/01/2023,14/04/2023,23/05/2023,06/01/2023,2.7,0.27
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,ed73,4,520,,06/01/2023,14/04/2023,24/05/2023,06/01/2023,0.9,0.333333333
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,1,501,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,8.8,0.417061611
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,2,502,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,8.9,0.282539683
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,3,503,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,7.6,0.28358209
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,4,504,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,3.3,0.286956522
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,1,505,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.8,0.486486486
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,2,506,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.8,0.45
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,3,507,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,2.2,0.379310345
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,4,508,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2.2,0.379310345
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,1,425,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.9,0.269406393
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,2,426,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,5.6,0.29015544
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,3,427,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.4,0.273291925
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,ed73,4,428,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.4,0.214285714
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,ed73,1,421,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,5.7,0.242553191
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,ed73,2,422,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,1.7,0.236111111
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,ed73,3,423,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,2.4,0.228571429
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,ed73,4,424,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,2,0.21978022
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,1,433,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,6.5,0.195195195
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,2,434,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5.3,0.20703125
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,3,435,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.8,0.231884058
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,4,436,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,5.5,0.183946488
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,1,437,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5.2,0.183098592
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,2,438,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,6.3,0.2
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,3,439,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5.4,0.174757282
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,4,440,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.5,0.210280374
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,1,493,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,2.8,0.264150943
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,2,494,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.1,0.252669039
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,3,495,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8.5,0.198135198
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,ed73,4,496,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.6,0.208144796
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,1,93,,09/01/2023,14/04/2023,27/05/2023,09/01/2023,2.5,0.172413793
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,2,94,,09/01/2023,14/04/2023,27/05/2023,09/01/2023,1.8,0.133333333
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,3,95,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2.2,0.150684932
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,ed73,4,96,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2,0.153846154
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,477,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,0.9,0.132352941
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,478,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.2,0.107142857
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,479,,09/01/2023,14/04/2023,16/05/2023,09/01/2023,0.9,0.136363636
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,480,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,0.9,0.136363636
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,521,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,0.7,0.102941176
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,522,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.3,0.147727273
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,523,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.3,0.142857143
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,524,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1,0.151515152
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,1,529,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.6,0.375
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,2,530,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.7,0.304347826
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,3,531,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.9,0.3
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,ed73,4,532,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,0.6,0.285714286
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,429,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.4,0.166666667
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,430,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.5,0.192307692
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,431,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.4,0.148148148
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,432,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.6,0.206896552
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,417,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.1,0.215686275
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,418,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.9,0.25
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,419,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.9,0.1875
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,420,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.3,0.206349206
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,1,441,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,0.9,0.243243243
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,2,442,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,1.4,0.225806452
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,3,443,,06/01/2023,14/04/2023,19/05/2023,06/01/2023,1,0.243902439
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,ed73,4,444,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,0.9,0.219512195
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,445,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,4.9,0.25388601
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,446,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,4.6,0.304635762
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,447,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,5.5,0.308988764
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,448,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,5.3,0.271794872
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,469,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.1,0.2
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,470,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.3,0.26
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,471,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.7,0.215189873
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,472,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,2.4,0.260869565
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,1,525,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.7,0.425
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,2,526,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,2.3,0.255555556
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,3,527,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.5,0.454545455
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,ed73,4,528,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,3.3,0.282051282
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,1,401,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,6.1,0.36746988
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,2,402,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,1.8,0.529411765
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,3,403,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,1.9,0.287878788
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,ed73,4,404,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,3,0.46875
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,449,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.6,0.173333333
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,450,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3.6,0.166666667
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,451,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3.9,0.2
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,452,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4,0.147601476
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,453,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.7,0.162650602
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,454,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3,0.188679245
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,455,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.7,0.181208054
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,456,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,2.5,0.201612903
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,1,457,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.3,0.302325581
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,2,458,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.2,0.315789474
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,3,459,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1,0.285714286
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,ed73,4,460,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.3,0.333333333
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,1,77,,11/01/2023,14/04/2023,26/05/2023,11/01/2023,3.1,0.219858156
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,2,78,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,1.9,0.152
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,3,79,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,4.1,0.21025641
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,4,80,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,2.9,0.252173913
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,1,81,,11/01/2023,14/04/2023,03/06/2023,11/01/2023,1,0.27027027
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,2,82,,11/01/2023,14/04/2023,31/05/2023,11/01/2023,0.5,0.277777778
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,3,83,,11/01/2023,14/04/2023,31/05/2023,11/01/2023,3.6,0.214285714
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,4,84,,11/01/2023,14/04/2023,05/06/2023,11/01/2023,1.7,0.207317073
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,1,533,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,1.7,0.25
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,2,534,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,1.6,0.258064516
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,3,535,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,1.7,0.288135593
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,ed73,4,536,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,1.2,0.25
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,1,65,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.7,0.102941176
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,2,66,,09/01/2023,14/04/2023,04/07/2023,09/01/2023,0.8,0.111111111
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,3,67,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.6,0.101694915
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,4,68,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,1.4,0.215384615
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,1,73,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.6,0.162162162
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,2,74,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.9,0.176470588
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,3,75,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.5,0.172413793
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,ed73,4,76,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,1,0.192307692
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,1,69,,09/01/2023,14/04/2023,28/05/2023,09/01/2023,1.7,0.197674419
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,2,70,,09/01/2023,14/04/2023,28/05/2023,09/01/2023,1.4,0.168674699
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,3,71,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.5,0.178571429
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,4,72,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.3,0.175675676
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,1,85,,09/01/2023,14/04/2023,16/06/2023,09/01/2023,1,0.217391304
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,2,86,,09/01/2023,14/04/2023,07/07/2023,09/01/2023,0.3,0.166666667
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,3,87,,09/01/2023,14/04/2023,14/06/2023,09/01/2023,0.8,0.228571429
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,4,88,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.8,0.228571429
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,1,89,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,0.7,0.28
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,2,90,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,0.5,0.208333333
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,3,91,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,0.6,0.24
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,ed73,4,92,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.3,0.2
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,413,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.9,0.222641509
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,414,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.6,0.201754386
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,415,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.8,0.188235294
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,416,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,8.1,0.237536657
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,465,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.4,0.184100418
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,466,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.5,0.1875
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,467,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,5,0.221238938
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,468,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3,0.170454545
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,1,509,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.5,0.160098522
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,2,510,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,7.3,0.194666667
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,3,511,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,6.1,0.190031153
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,ed73,4,512,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.4,0.258373206
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,405,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,5.9,0.305699482
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,406,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,6.1,0.303482587
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,407,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,5.1,0.278688525
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,408,,10/01/2023,14/04/2023,03/06/2023,10/01/2023,8.4,0.260869565
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,409,,10/01/2023,14/04/2023,28/05/2023,10/01/2023,3.9,0.186602871
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,410,,10/01/2023,14/04/2023,29/05/2023,10/01/2023,4.1,0.193396226
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,411,,10/01/2023,14/04/2023,26/05/2023,10/01/2023,6.2,0.167115903
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,412,,10/01/2023,14/04/2023,29/05/2023,10/01/2023,4.9,0.223744292
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,497,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.4,0.361702128
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,498,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.1,0.191823899
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,499,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,5.4,0.262135922
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,500,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.8,0.368932039
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,1,513,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.7,0.221122112
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,2,514,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.1,0.242857143
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,3,515,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.6,0.266129032
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,ed73,4,516,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.4,0.248847926
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1125,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,4.8,0.163822526
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1126,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,4.3,0.166666667
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1127,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,4.8,0.164383562
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1128,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,7.2,0.155844156
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1129,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,9.5,0.152979066
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1130,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,9.4,0.138235294
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1131,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,7.1,0.128158845
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1132,,05/01/2023,14/04/2023,04/05/2023,05/01/2023,11.7,0.214285714
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1133,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4.9,0.178181818
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1134,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,5.7,0.167155425
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1135,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,6.1,0.1747851
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1136,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,7.7,0.212121212
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,1,1137,,05/01/2023,14/04/2023,13/05/2023,05/01/2023,5.1,0.177083333
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,2,1138,,05/01/2023,14/04/2023,13/05/2023,05/01/2023,5.4,0.151685393
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,3,1139,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,6.9,0.172069825
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,ed73,4,1140,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,8.9,0.185803758
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,ed73,1,1121,,05/01/2023,14/04/2023,31/05/2023,05/01/2023,6.3,0.342391304
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,ed73,2,1122,,05/01/2023,14/04/2023,26/05/2023,05/01/2023,2.4,0.363636364
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,ed73,3,1123,,05/01/2023,14/04/2023,23/05/2023,05/01/2023,7.8,0.345132743
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,ed73,4,1124,,05/01/2023,14/04/2023,23/05/2023,05/01/2023,4.3,0.341269841
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,ed73,1,1141,,05/01/2023,14/04/2023,17/05/2023,05/01/2023,5.4,0.350649351
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,ed73,2,1142,,05/01/2023,14/04/2023,19/05/2023,05/01/2023,5.6,0.309392265
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,ed73,3,1143,,05/01/2023,14/04/2023,19/05/2023,05/01/2023,3.4,0.295652174
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,ed73,4,1144,,05/01/2023,14/04/2023,17/05/2023,05/01/2023,3.4,0.295652174
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,1,1145,,09/01/2023,14/04/2023,16/05/2023,09/01/2023,8.5,0.162835249
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,2,1146,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,9.1,0.157439446
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,3,1147,,09/01/2023,14/04/2023,18/05/2023,09/01/2023,8.3,0.375565611
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,ed73,4,1148,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,8.6,0.315018315
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,1,777,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,6.8,0.393063584
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,2,778,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,3.1,0.28440367
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,3,779,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,7.1,0.314159292
+MA_23,exp2,Hbog_8519,Hordeum bogdanii,NGB8519,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,4,780,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,9.9,0.35106383
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,1,785,,09/01/2023,14/04/2023,07/06/2023,09/01/2023,2.1,0.256097561
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,2,786,,09/01/2023,14/04/2023,09/06/2023,09/01/2023,1.6,0.253968254
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,3,787,,09/01/2023,14/04/2023,07/06/2023,09/01/2023,3,0.229007634
+MA_23,exp2,Hbog_90005,Hordeum bogdanii,NGB90005,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,4,788,,09/01/2023,14/04/2023,10/06/2023,09/01/2023,4.9,0.209401709
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,1,793,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,6,0.20979021
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,2,794,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.7,0.211711712
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,3,795,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.2,0.227848101
+MA_23,exp2,Hbog_90046,Hordeum bogdanii,NGB90046,1,excld,Hordeum,PerHord,Hbog,P,CA,sand,4,796,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,8,0.201511335
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,1,765,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,2.6,0.213114754
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,2,766,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,2,0.217391304
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,3,767,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,2,0.23255814
+MA_23,exp2,Hbra_6801,Hordeum brachyantherum subsp. californicum,NGB6801,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,4,768,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,3.3,0.194117647
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,1,789,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,1.9,0.2
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,2,790,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.5,0.172413793
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,3,791,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.5,0.221238938
+MA_23,exp2,Hbra_90009,Hordeum brachyantherum subsp. californicum,NGB90009,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,4,792,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2,0.210526316
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,1,821,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,2.7,0.160714286
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,2,822,,06/01/2023,14/04/2023,26/05/2023,06/01/2023,2.5,0.161290323
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,3,823,,06/01/2023,14/04/2023,23/05/2023,06/01/2023,1.7,0.193181818
+MA_23,exp2,Hbra_90222,Hordeum brachyantherum subsp. californicum,NGB90222,1,excld,Hordeum,PerHord,Hbra,P,NoA,sand,4,824,,06/01/2023,14/04/2023,24/05/2023,06/01/2023,3.1,0.192546584
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,1,805,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,3.1,0.25203252
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,2,806,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.3,0.233695652
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,3,807,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,2.8,0.282828283
+MA_23,exp2,Hchi_90118,Hordeum chilense,NGB90118,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,4,808,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.6,0.220095694
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,1,809,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.9,0.206521739
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,2,810,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.3,0.213114754
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,3,811,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.3,0.433333333
+MA_23,exp2,Hchi_90119,Hordeum chilense,NGB90119,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,4,812,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.7,0.22972973
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,1,729,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,2.7,0.252336449
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,2,730,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,2.7,0.236842105
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,3,731,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,7.7,0.228486647
+MA_23,exp2,Hchi_972,Hordeum chilense,GRA972,1,excld,Hordeum,PerHord,Hchi,P,CAP,sand,4,732,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.7,0.205240175
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,sand,1,725,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.6,0.244680851
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,sand,2,726,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,5.3,0.229437229
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,sand,3,727,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,2.8,0.245614035
+MA_23,exp2,Hcom_1204,Hordeum comosum,GRA1204,1,excld,Hordeum,PerHord,Hcom,P,PG,sand,4,728,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,3.4,0.215189873
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,1,737,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,4.4,0.137931034
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,2,738,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,2.4,0.24742268
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,3,739,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.5,0.137795276
+MA_23,exp2,Hcor_6453,Hordeum cordobense,NGB6453,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,4,740,,09/01/2023,14/04/2023,19/05/2023,09/01/2023,3.2,0.253968254
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,1,741,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.4,0.246376812
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,2,742,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,3.6,0.241610738
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,3,743,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,2.7,0.221311475
+MA_23,exp2,Hcor_6454,Hordeum cordobense,NGB6454,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,4,744,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.5,0.246478873
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,1,797,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,3.4,0.248175182
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,2,798,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,6.6,0.225255973
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,3,799,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,7.1,0.206997085
+MA_23,exp2,Hcor_90056,Hordeum cordobense,NGB90056,1,excld,Hordeum,PerHord,Hcor,P,CAP,sand,4,800,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.5,0.279503106
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,1,701,,09/01/2023,14/04/2023,27/05/2023,09/01/2023,2.2,0.133333333
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,2,702,,09/01/2023,14/04/2023,27/05/2023,09/01/2023,1.9,0.137681159
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,3,703,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,1.5,0.153061224
+MA_23,exp2,Here_6816,Hordeum erectifolium,NGB6816,2,2plus,Hordeum,PerHord,Here,P,CAP,sand,4,704,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,2.5,0.121359223
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,sand,1,781,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,0.5,0.192307692
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,sand,2,782,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.8,0.233766234
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,sand,3,783,,09/01/2023,14/04/2023,16/05/2023,09/01/2023,1.9,0.243589744
+MA_23,exp2,Heuc_8535,Hordeum euclaston,NGB98535,1,excld,Hordeum,AnnHord,Heuc,A,CAP,sand,4,784,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,2.4,0.338028169
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,1,825,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,1.3,0.194029851
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,2,826,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,3.1,0.276785714
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,3,827,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,3.6,0.28125
+MA_23,exp2,Heuc_90233,Hordeum euclaston,NGB90233,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,4,828,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,4.2,0.35
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,1,833,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,2.3,0.46
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,2,834,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,2,0.363636364
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,3,835,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,1.8,0.418604651
+MA_23,exp2,Heuc_90342,Hordeum euclaston,NGB90342,2,2plus,Hordeum,AnnHord,Heuc,A,CAP,sand,4,836,,06/01/2023,14/04/2023,14/05/2023,06/01/2023,1.9,0.475
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,1,733,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.5,0.205479452
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,2,734,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.3,0.180555556
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,3,735,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.2,0.230769231
+MA_23,exp2,Hint_15675,Hordeum intercedens,NGB15675,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,4,736,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.1,0.244444444
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,1,721,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1,0.196078431
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,2,722,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.9,0.197916667
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,3,723,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,0.9,0.176470588
+MA_23,exp2,Hint_15676,Hordeum intercedens,NGB15676,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,4,724,,06/01/2023,14/04/2023,16/05/2023,06/01/2023,1.2,0.230769231
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,1,745,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,1.3,0.166666667
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,2,746,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,NA,NA
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,3,747,,06/01/2023,14/04/2023,19/05/2023,06/01/2023,1.4,0.12962963
+MA_23,exp2,Hint_6474,Hordeum intercedens,NGB6474,2,2plus,Hordeum,AnnHord,Hint,A,NoA,sand,4,748,,06/01/2023,14/04/2023,17/05/2023,06/01/2023,1.7,0.1328125
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,1,749,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,3.6,0.248275862
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,2,750,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,4.6,0.197424893
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,3,751,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,4.9,0.21875
+MA_23,exp2,Hmar_6510,Hordeum marinum subsp. gussoneanum,NGB6510,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,4,752,,06/01/2023,14/04/2023,22/05/2023,06/01/2023,3.6,0.292682927
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,1,773,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.2,0.171428571
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,2,774,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.5,0.157894737
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,3,775,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.3,0.164556962
+MA_23,exp2,Hmar_7294,Hordeum marinum subsp. gussoneanum,NGB7294,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,4,776,,06/01/2023,14/04/2023,13/05/2023,06/01/2023,1.4,0.172839506
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,1,829,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,5.4,0.606741573
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,2,830,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,6.5,0.670103093
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,3,831,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,4.8,0.676056338
+MA_23,exp2,Hmar_90240,Hordeum marinum subsp. gussoneanum,NGB90240,1,excld,Hordeum,AnnHord,Hmar,A,WEM,sand,4,832,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,6,0.454545455
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,sand,1,705,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.6,0.225490196
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,sand,2,706,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.2,0.323232323
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,sand,3,707,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.9,0.247474747
+MA_23,exp2,Hmur_2009,Hordeum murinum subsp. murinum,BCC2009,1,excld,Hordeum,AnnHord,Hmur.G1,A,WEM,sand,4,708,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,2.2,0.271604938
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,1,753,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4.1,0.190697674
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,2,754,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,6.2,0.18452381
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,3,755,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,5.3,0.20703125
+MA_23,exp2,Hmur_6525,Hordeum murinum subsp. glaucum,NGB6525,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,4,756,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,5.7,0.2
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,1,757,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,1.7,0.177083333
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,2,758,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,3.7,0.215116279
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,3,759,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,2.8,0.213740458
+MA_23,exp2,Hmur_6527,Hordeum murinum subsp. glaucum,NGB6527,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,4,760,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,2.3,0.191666667
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,1,761,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,0.8,0.205128205
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,2,762,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.1,0.22
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,3,763,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.1,0.215686275
+MA_23,exp2,Hmur_6544,Hordeum murinum subsp. glaucum,NGB6544,1,excld,Hordeum,AnnHord,Hmur,A,WEM,sand,4,764,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,1.1,0.234042553
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,1,685,,11/01/2023,14/04/2023,26/05/2023,11/01/2023,2,0.206185567
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,2,686,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,2.6,0.189781022
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,3,687,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,1.4,0.102941176
+MA_23,exp2,Hmut_6545,Hordeum muticum,NGB6545,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,4,688,,11/01/2023,14/04/2023,27/05/2023,11/01/2023,1.4,0.2
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,1,689,,11/01/2023,14/04/2023,03/06/2023,11/01/2023,2.9,0.325842697
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,2,690,,11/01/2023,14/04/2023,31/05/2023,11/01/2023,2.6,0.230088496
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,3,691,,11/01/2023,14/04/2023,31/05/2023,11/01/2023,2.9,0.224806202
+MA_23,exp2,Hmut_6547,Hordeum muticum,NGB6547,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,4,692,,11/01/2023,14/04/2023,05/06/2023,11/01/2023,2.4,0.222222222
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,1,837,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,3.4,0.206060606
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,2,838,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,2.7,0.207692308
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,3,839,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,2.3,0.244680851
+MA_23,exp2,Hmut_90357,Hordeum muticum,NGB90357,1,excld,Hordeum,PerHord,Hmut,P,CAP,sand,4,840,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,2.5,0.227272727
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,1,673,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,0.3,0.076923077
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,2,674,,09/01/2023,14/04/2023,04/07/2023,09/01/2023,0.5,0.227272727
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,3,675,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,NA,NA
+MA_23,exp2,Hpat_2065,Hordeum patagonicum subsp. magellanicum,BCC2065,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,4,676,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,NA,NA
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,1,677,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.6,0.162162162
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,2,678,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.3,0.15
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,3,679,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.5,0.217391304
+MA_23,exp2,Hpat_989,Hordeum patagonicum subsp. setifolium,GRA989,1,excld,Hordeum,PerHord,Hpat,P,PG,sand,4,680,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.6,0.166666667
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,1,681,,09/01/2023,14/04/2023,28/05/2023,09/01/2023,1,0.222222222
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,2,682,,09/01/2023,14/04/2023,28/05/2023,09/01/2023,1.6,0.181818182
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,3,683,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.8,0.197802198
+MA_23,exp2,Hpub_2068,Hordeum pubiflorum subsp. halophilum,BCC2068,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,4,684,,09/01/2023,14/04/2023,29/05/2023,09/01/2023,1.9,0.175925926
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,1,693,,09/01/2023,14/04/2023,16/06/2023,09/01/2023,NA,NA
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,2,694,,09/01/2023,14/04/2023,07/07/2023,09/01/2023,1.6,2.666666667
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,3,695,,09/01/2023,14/04/2023,14/06/2023,09/01/2023,1.8,1.5
+MA_23,exp2,Hpub_6576,Hordeum pubiflorum,NGB6576,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,4,696,,09/01/2023,14/04/2023,26/06/2023,09/01/2023,1.9,1.1875
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,1,697,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,0.5,0.208333333
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,2,698,,09/01/2023,14/04/2023,31/05/2023,09/01/2023,0.5,0.357142857
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,3,699,,09/01/2023,14/04/2023,02/06/2023,09/01/2023,0.3,0.25
+MA_23,exp2,Hpub_6583,Hordeum pubiflorum,NGB6583,1,excld,Hordeum,PerHord,Hpub,P,PG,sand,4,700,,09/01/2023,14/04/2023,03/06/2023,09/01/2023,0.2,0.5
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,1,717,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,5.7,0.183279743
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,2,718,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,6,0.177514793
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,3,719,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.9,0.189189189
+MA_23,exp2,Hpus_2049,Hordeum pusillum,BCC2049,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,4,720,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.8,0.197530864
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,1,769,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.7,0.194736842
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,2,770,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.4,0.165048544
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,3,771,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.2,0.202531646
+MA_23,exp2,Hpus_6888,Hordeum pusillum,NGB6888,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,4,772,,09/01/2023,14/04/2023,22/05/2023,09/01/2023,3.9,0.172566372
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,1,813,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.1,0.180851064
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,2,814,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,4.6,0.173584906
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,3,815,,09/01/2023,14/04/2023,26/05/2023,09/01/2023,4.3,0.166666667
+MA_23,exp2,Hpus_90148,Hordeum pusillum,NGB90148,2,2plus,Hordeum,AnnHord,Hpus,A,NoA,sand,4,816,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,4.9,0.228971963
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,709,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,3.6,0.305084746
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,710,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,4.2,0.2625
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,711,,10/01/2023,14/04/2023,02/06/2023,10/01/2023,6.4,0.197530864
+MA_23,exp2,Hste_2021,Hordeum stenostachys,BCC2021,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,712,,10/01/2023,14/04/2023,03/06/2023,10/01/2023,2.9,0.23015873
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,713,,10/01/2023,14/04/2023,28/05/2023,10/01/2023,4.7,0.254054054
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,714,,10/01/2023,14/04/2023,29/05/2023,10/01/2023,4.3,0.284768212
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,715,,10/01/2023,14/04/2023,26/05/2023,10/01/2023,4.4,0.181069959
+MA_23,exp2,Hste_2041,Hordeum stenostachys,BCC2041,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,716,,10/01/2023,14/04/2023,29/05/2023,10/01/2023,5.2,0.165605096
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,801,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.4,0.200743494
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,802,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.3,0.163076923
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,803,,09/01/2023,14/04/2023,23/05/2023,09/01/2023,5.4,0.232758621
+MA_23,exp2,Hste_90070,Hordeum stenostachys,NGB90070,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,804,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.9,0.189320388
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,1,817,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.3,0.262376238
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,2,818,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,6.2,0.16893733
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,3,819,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,5.1,0.186813187
+MA_23,exp2,Hste_90152,Hordeum stenostachys,NGB90152,2,2plus,Hordeum,PerHord,Hste,P,CAP,sand,4,820,,09/01/2023,14/04/2023,24/05/2023,09/01/2023,3.2,0.246153846
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,845,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,3.6,0.179104478
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,846,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,7.9,0.165271967
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,847,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,8,0.18957346
+MA_23,exp2,Hvul_369,Hordeum vulgare L. subsp. spontaneum,HID369,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,848,,05/01/2023,14/04/2023,08/05/2023,05/01/2023,10.3,0.194339623
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,849,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,9.7,0.20995671
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,850,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,7,0.169082126
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,851,,05/01/2023,14/04/2023,06/05/2023,05/01/2023,4.8,0.198347107
+MA_23,exp2,Hvul_382,Hordeum vulgare L. subsp. spontaneum,HID382,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,852,,05/01/2023,14/04/2023,04/05/2023,05/01/2023,10.1,0.164495114
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,853,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4.5,0.202702703
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,854,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,4.5,0.191489362
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,855,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,2.7,0.166666667
+MA_23,exp2,Hvul_4,Hordeum vulgare L. subsp. spontaneum,HID4,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,856,,05/01/2023,14/04/2023,09/05/2023,05/01/2023,3.3,0.171875
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,1,857,,05/01/2023,14/04/2023,13/05/2023,05/01/2023,5.6,0.179487179
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,2,858,,05/01/2023,14/04/2023,13/05/2023,05/01/2023,6.1,0.197411003
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,3,859,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,6,0.182926829
+MA_23,exp2,Hvul_64,Hordeum vulgare L. subsp. spontaneum,HID64,2,2plus,Hordeum,Wild,Hspo,A,WEM,sand,4,860,,05/01/2023,14/04/2023,11/05/2023,05/01/2023,6.4,0.167979003
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,sand,1,841,,05/01/2023,14/04/2023,31/05/2023,05/01/2023,2.1,0.276315789
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,sand,2,842,,05/01/2023,14/04/2023,26/05/2023,05/01/2023,8.9,0.34765625
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,sand,3,843,,05/01/2023,14/04/2023,23/05/2023,05/01/2023,3.7,0.31092437
+MA_23,exp2,Hvul_GP,Hordeum vulgare L.,Golden Promise,1,excld,Hordeum,Cultivated,Hgpr,A,EL,sand,4,844,,05/01/2023,14/04/2023,23/05/2023,05/01/2023,8,0.278745645
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,sand,1,861,,05/01/2023,14/04/2023,17/05/2023,05/01/2023,5.4,0.418604651
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,sand,2,862,,05/01/2023,14/04/2023,19/05/2023,05/01/2023,12.1,0.287410926
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,sand,3,863,,05/01/2023,14/04/2023,19/05/2023,05/01/2023,9.6,0.24742268
+MA_23,exp2,Hvul_Igri,Hordeum vulgare L.,Igri,1,excld,Hordeum,Cultivated,Higr,A,EL,sand,4,864,,05/01/2023,14/04/2023,17/05/2023,05/01/2023,12,0.4743083
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,1,865,,09/01/2023,14/04/2023,16/05/2023,09/01/2023,25.1,0.252008032
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,2,866,,09/01/2023,14/04/2023,13/05/2023,09/01/2023,19.2,0.409381663
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,3,867,,09/01/2023,14/04/2023,18/05/2023,09/01/2023,12.4,0.365781711
+MA_23,exp2,Hvul_Morex,Hordeum vulgare L.,Morex,2,2plus,Hordeum,Cultivated,Hmor,A,EL,sand,4,868,,09/01/2023,14/04/2023,14/05/2023,09/01/2023,11.9,0.426523297
