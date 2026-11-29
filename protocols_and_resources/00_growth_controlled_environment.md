@@ -2,7 +2,7 @@
 
 ## Plant material
 
-1. A total of 45 accessions, belonging to 16 *Hordeum* species, were used in the study.
+1. A total of 41 accessions, belonging to 16 *Hordeum* species, were used in the study.
 
 2. The accessions included three diverse wild barley accessions (*Hordeum vulgare* ssp. *spontaneum*) from Israel, Turkey, and Iraq, and three barley cultivars (*Hordeum vulgare* ssp. *vulgare). 
 
