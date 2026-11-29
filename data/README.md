@@ -5,4 +5,5 @@ This project draws on multiple data types. The primary data comprise measurement
 1. bioclimatic variables from WorldClim 2 obtained at a resolution of 2.5 minutes (Fick and Hijmans 2017) 
 2. publicly available georeferenced observations of the *Hordeum* species (excluding domesticated barley) from Global Biodiversity Information (GBIF.org, 2022), the New York Botanical Garden (NYBG; http://sweetgum.nybg.org/science/ih/; accessed 16.08.2022), and the North American Network of Small Herbaria (NANSH; https://nansh.org/portal/collections/index.php; accessed 16.08.2022).
 3. Landcover descriptions retrieved from the European Union's Copernicus Land Monitoring Service (Land Cover 2019, version 3, 100m raster resolution; Buchhorn et al., 2020).
+4. Accession-based phylogenetic tree obtained from Hellwig et al., 2025
 
