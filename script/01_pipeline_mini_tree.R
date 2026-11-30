@@ -1,4 +1,3 @@
-
 # Title: Prunning accession-based phylogenetic tree (from Hellwig et al., 2025) to retain accessions included in my study
 
 # Author: Michael Anokye
@@ -13,15 +12,15 @@ library(dplyr)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd()
 # -------------------------------
 # Load phylogenetic tree
 # -------------------------------
-#genTree_raw <- read.tree("../dataset/06_res---accession_based_ML_tree.newick")
+#genTree_raw <- read.tree("06_res---accession_based_ML_tree.newick")
 #file.exists("../../../studies/PhylogeneticTree/resources/06_res---accession_based_ML_tree.newick")
 
-genTree_raw <- read.tree("../../../studies/PhylogeneticTree/resources/06_res---accession_based_ML_tree.newick")
+genTree_raw <- read.tree("06_res---accession_based_ML_tree.newick")
 
 # Root the tree (adjust node if necessary)
 genTree_rooted <- root(genTree_raw, node = 92)  
@@ -39,7 +38,7 @@ dev.off()
 # Load and clean phenotypic data
 # -------------------------------
 
-dtaPheno_raw <- read.csv("../../da-00_blup_estimates/dataset/00_all_traits_data_2021_to_2023.csv") %>%
+dtaPheno_raw <- read.csv("00_all_traits_data_2021_to_2023.csv") %>%
   dplyr::select(accession, life_form, guide, ecotype, 
                 "Flag_leaf_area" = fla,
                 "Flag_leaf_length" = ll,
@@ -86,7 +85,7 @@ dtaPheno_clean <- dtaPheno_raw[!dtaPheno_raw$accession %in% missing.traits, ]
 # Match genetic and phenotypic data
 # -------------------------------
 #accDict <- read.csv("../dataset/03_pheno-gene_dictionary_new.csv")# pheno-gene_dictionary_new.csv is saved under dataset in assay
-accDict <- read.csv("../../../studies/PhenoGeneDictionary/resources/03_pheno-gene_dictionary_new.csv")
+accDict <- read.csv("03_pheno-gene_dictionary_new.csv")
 
 accDict <- accDict[!is.na(accDict$gene.acc),] # remove NAs
 
@@ -102,7 +101,7 @@ accs_to_keep <- genTree_rooted$tip.label[genTree_rooted$tip.label %in% dtaPheno$
 genTree <- drop.tip(genTree_rooted, setdiff(genTree_rooted$tip.label, accs_to_keep))
 
 
-pdf("../dataset/FigS1a.pdf",width = 12, height = 12)
+pdf("../dataset/Fig1a.pdf",width = 12, height = 12)
 
 plot.phylo(genTree, cex=0.5) # mini tree
 
