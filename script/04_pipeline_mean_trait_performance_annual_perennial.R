@@ -1,4 +1,3 @@
-
 # Title: Comparing mean trait performance across life history groups using blup-adjusted means
 
 # Author: Michael Anokye
@@ -10,7 +9,7 @@ rm(list = ls()) # clear r environment
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd("put your own here")
 getwd()
 
 #=============================================#
@@ -28,7 +27,7 @@ library(cowplot)
 # DATA
 #=============================================#
 
-data <- read.csv("../../da-00_blup_estimates/dataset/02_blup_estimates_all_25_traits_processed.csv") %>% 
+data <- read.csv("02_blup_estimates_all_25_traits_processed.csv") %>% 
   dplyr::select(accession, species.short, guide, life_form, ecotype, genus,
                 fla, ll,lw, hgt, sb.dw, cd.base, sb.har,sla,fl.n, fl.c, fl.cnr,  
                 dth.ar,fn,spl,rb.har,
@@ -238,7 +237,7 @@ combined_plot <- plot_grid(plotlist = plots, ncol = ncol, align = "hv")
 
 print(combined_plot)
 
-ggsave("../dataset/Fig2_f-ad.pdf",
+ggsave("../dataset/FigS3a-y.pdf",
        combined_plot,
        width = 20,
        height = 15)
