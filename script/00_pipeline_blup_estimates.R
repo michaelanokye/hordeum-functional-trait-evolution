@@ -1,4 +1,3 @@
-
 # Title: generating Best Linear Unbiased Prediction (BLUP), BLUP-adjusted means of phenotypic traits for downstream analysis 
 
 # Author: Michael Anokye
@@ -11,7 +10,7 @@ library(tidyverse)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd("put your own here")
 getwd()
 
 #Load in data
@@ -19,7 +18,7 @@ getwd()
 #Note: this dataset arise from manual, carbon and nitrogen, grain and leaf area plus specific leaf area measurements (four data types). 
 # since there were more experiments, I have filtered only experiment one, substrate ED73 and materials with more than two years of data for the purposes of this arc. 
 # 
-data.Pheno <- read.csv("../dataset/00_all_traits_data_2021_to_2023.csv") %>% # 
+data.Pheno <- read.csv("00_all_traits_data_2021_to_2023.csv") %>% # 
   filter(
     experiment_types == "exp1",
     substrate == "ed73",
