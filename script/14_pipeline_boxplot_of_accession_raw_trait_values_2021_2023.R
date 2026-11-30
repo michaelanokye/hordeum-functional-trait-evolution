@@ -1,4 +1,3 @@
-
 # Title: Trait means of individual accessions across experimental seasons (raw data) 
 
 # Author: Michael Anokye
@@ -25,13 +24,13 @@ library(psych)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd("put your own here")
 getwd() 
 
 # File upload ####
 
 # INDIVIDUAL SHOOT DATA
-comb.shoot <- read.csv("../../da-00_blup_estimates/dataset/00_all_traits_data_2021_to_2023.csv")%>% # MA_21-23_comb_tidy.csv
+comb.shoot <- read.csv("00_all_traits_data_2021_to_2023.csv")%>% # MA_21-23_comb_tidy.csv
   filter(experiment_types=="exp1")%>%
   #filter(exp_sub=="exp1")%>%
   filter(substrate=="ed73")%>%
