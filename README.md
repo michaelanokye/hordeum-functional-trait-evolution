@@ -19,11 +19,13 @@ Despite growing interest in developing perennial cereal crops for sustainable pr
 
 In this project, we measured 25 traits in 16 annual and perennial *Hordeum* species (41 accessions), including barley, grown over three seasons in a common garden. Using a phylogenetic framework, we (i) identified traits that distinguish independent annual from perennial lineages and (ii) tested how life history relates to climate niche variation.
 
-Within the *Hordeum* clade, wild and cultivated barley are distinguished by high growth rates and large organs, independently of domestication. Annual and perennial accessions differed in resource allocation: annuals had higher harvest index and leaf and grain nitrogen, while perennials produced carbon-rich tissues and sustained vegetative growth. Annual species were associated with warmer habitats, greater interannual temperature variability, and more human-disturbed environments than perennials. Seasonal temperature variation shaped trait syndromes: annual traits aligned with temperature in the driest quarter, reflecting selection under terminal stress, whereas perennial traits correlated with temperature in the wettest quarter, the growth phase shaping performance and survival.
+Within the *Hordeum* clade, wild and cultivated barley are distinguished by high growth rates and large organs, independently of domestication. Annual and perennial accessions differed in resource allocation: annuals had higher harvest index and leaf and grain nitrogen, while perennials produced carbon-rich tissues and sustained vegetative growth. 
+
+Annual species were associated with warmer habitats, greater interannual temperature variability, and more human-disturbed environments than perennials. Seasonal temperature variation shaped trait syndromes: annual traits aligned with temperature in the driest quarter, reflecting selection under terminal stress, whereas perennial traits correlated with temperature in the wettest quarter, the growth phase shaping performance and survival.
 
 We provide important information on traits and climate adaptations underlying perennial persistence and annual resource strategies, relevant for developing perennial cereal crops. 
 
 #
-The repository contains the r scripts, primary and secondary data used in the manuscript Phylogeny, thermal seasonality, and life history shape trait variation in annual and perennial barley relatives. Manuscript can be accessed here (biorxiv): https://doi.org/10.64898/2026.06.02.729615    
+The repository contains the r scripts, primary and secondary data used in the manuscript *Phylogeny, thermal seasonality, and life history shape trait variation in annual and perennial barley relatives*. Manuscript can be accessed here (biorxiv): https://doi.org/10.64898/2026.06.02.729615    
 
 
