@@ -1548,7 +1548,7 @@ ggsave(
 
 
 ggsave(
-  filename = "trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected.pdf",
+  filename = "Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected.pdf",
   plot = p2,
   width = 4,
   height = 4,
@@ -1558,7 +1558,7 @@ ggsave(
 
 
 ggsave(
-  filename = "trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected_no_cb.pdf",
+  filename = "Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected_no_cb.pdf",
   plot = p2,
   width = 4,
   height = 4,
@@ -1781,7 +1781,7 @@ names(dta)[5] <-"lifeform"
 
 write.csv(
   dta,
-  file = "trait_hypervolume/phenos.blups.with.all.pcoas.csv",
+  file = "21_phenos_blups_with_all_pcoas.csv", 
   row.names = FALSE
 )
 
@@ -1802,7 +1802,7 @@ library(RColorBrewer)
 #read data
 
 all_39_pcoas <- read.csv(
-  "phenos.blups.with.all.pcoas.csv"
+  "21_phenos_blups_with_all_pcoas.csv"
 ) %>% 
   #filter(life_form=="A")%>% 
   #filter(life_form=="P")%>% 
