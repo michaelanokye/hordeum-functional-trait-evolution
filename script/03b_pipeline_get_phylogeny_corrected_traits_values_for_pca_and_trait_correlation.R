@@ -1,5 +1,3 @@
-
-
 # Title: PCA using phylogeny corrected values of 2021 to 2023 data (annual vs. perennial comparative analysis)
 
 # Author: Michael Anokye
@@ -21,7 +19,7 @@ library(ggplot2)
 
 
 # set working directory ####
-setwd("Z:/home/anokye/Doctoral Studies_HHU/Analysis/hordeum_project/2023/ionome/output/lifespan_comparison")
+setwd("put your own here")
 
 
 # -------------------------------
