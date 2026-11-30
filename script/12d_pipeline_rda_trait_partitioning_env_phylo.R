@@ -9,7 +9,7 @@ library(tidyverse)
 
 
 # Set the working directory
-setwd("Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/rda")
+setwd("put your own here")
 
 # Check that the working directory is correct
 getwd()
@@ -467,7 +467,7 @@ p
 
 
 ggsave(
-  filename = "Figure_RDA_variance_partitioning.pdf",
+  filename = "FigS8.pdf",
   plot = p,
   width = 5,
   height = 5,
