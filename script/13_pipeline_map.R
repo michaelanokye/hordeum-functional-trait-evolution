@@ -10,8 +10,6 @@
 #install.packages("ggspatial")
 #install.packages("sf")
 
-
-
 # Load required libraries
 library(tidyverse)
 library(sf)
@@ -27,7 +25,7 @@ library(showtext)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd() 
 
 # Load Arial
@@ -35,7 +33,7 @@ font_add("Arial", "C:/Windows/Fonts/arial.ttf")  # Adjust path if needed
 showtext_auto()  # Enable showtext rendering
 
 # Load Data
-data <- read.csv("../../../studies/BioClim/resources/18_env_vars_processed.csv")
+data <- read.csv("18_env_vars_processed.csv")
 
 data <- data %>%
   dplyr::filter(!accession %in% c("Hvul_382", "Hbog_90046", "Hchi_90118", "Hchi_972", "Heuc_90342",
@@ -127,7 +125,7 @@ print(map)
 #ggsave("Global_Climate_Map.svg", map, dpi = 600, width = 12, height = 8)
 #ggsave("Global_Climate_Map.pdf", map, device = cairo_pdf, dpi = 600, width = 12, height = 8)
 #ggsave("Fig1a_Map.pdf", map, device = cairo_pdf, dpi = 600, width = 12, height = 8)
-ggsave("../dataset/FigS1b.pdf", map, dpi = 600, width = 12, height = 8)
+ggsave("../dataset/Fig1b.pdf", map, dpi = 600, width = 12, height = 8)
 
 
 # Save as Enhanced Metafile (EMF)
