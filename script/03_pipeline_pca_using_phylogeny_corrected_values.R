@@ -17,7 +17,7 @@ library(phytools)
 library(tidyr)
 library(ggplot2)
 
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd("put your own here")
 getwd()
 
 
@@ -25,7 +25,7 @@ getwd()
 # Load phylogenetic tree
 # -------------------------------
 #genTree_raw <- read.tree("../dataset/06_res---accession_based_ML_tree.newick")
-genTree_raw <- read.tree("../../../studies/PhylogeneticTree/resources/06_res---accession_based_ML_tree.newick")
+genTree_raw <- read.tree("06_res---accession_based_ML_tree.newick")
 
 
 # Root the tree (adjust node if necessary)
@@ -35,7 +35,7 @@ plot.phylo(genTree_rooted, cex = 0.5)
 # -------------------------------
 # Load and clean phenotypic data
 # -------------------------------
-dtaPheno_raw <- read.csv("../../da-00_blup_estimates/dataset/02_blup_estimates_all_25_traits_processed.csv") %>%
+dtaPheno_raw <- read.csv("02_blup_estimates_all_25_traits_processed.csv") %>%
   dplyr::select(accession, life_form, guide, ecotype, 
     "Flag_leaf_area" = fla,
     "Flag_leaf_length" = ll,
@@ -81,7 +81,7 @@ dtaPheno_clean <- dtaPheno_raw[!dtaPheno_raw$accession %in% missing.traits, ]
 # Match genetic and phenotypic data
 # -------------------------------
 #accDict <- read.csv("../dataset/03_pheno-gene_dictionary_new.csv")# pheno-gene_dictionary_new.csv is saved under dataset in assay
-accDict <- read.csv("../../../studies/PhenoGeneDictionary/resources/03_pheno-gene_dictionary_new.csv")
+accDict <- read.csv("03_pheno-gene_dictionary_new.csv")
 
 accDict <- accDict[!is.na(accDict$gene.acc),] # remove NAs
 
@@ -493,7 +493,7 @@ combined_plot <- ggarrange(
 print(combined_plot)
 
 ggsave(
-  filename = "../dataset/FigS3a-e.pdf",
+  filename = "../dataset/Fig3a-e.pdf",
   plot = combined_plot,
   width = 30, height = 25,   
   units = "cm",
@@ -520,7 +520,7 @@ custom_col <- colorRampPalette(c("darkblue", "white", "darkred"))(200)  # High c
 
 #if pdf is not showing, go to session, restart and plot again. However, remember to load libraries again
 #pdf("PCA_loadings_heatmap_25_phenos_41_accs.pdf", width = 5, height = 5)  # High-res PDF
-pdf("../dataset/FigS3f.pdf", width = 5, height = 6)  
+pdf("../dataset/FigS2.pdf", width = 5, height = 6)  
 pheatmap(loadings, 
          cluster_rows = FALSE, cluster_cols = FALSE, 
          color = custom_col,  
