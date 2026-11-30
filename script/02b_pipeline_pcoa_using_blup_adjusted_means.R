@@ -1,4 +1,3 @@
-
 # ===============================
 
 # PCoA SCRIPT (Euclidean distance)
@@ -24,7 +23,7 @@ library(dplyr)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd()
 
 # ===============================
@@ -33,7 +32,7 @@ getwd()
 
 # ===============================
 
-merge.acc.all <- read.csv("../../da-00_blup_estimates/dataset/02_blup_estimates_all_25_traits_processed.csv") %>%
+merge.acc.all <- read.csv("02_blup_estimates_all_25_traits_processed.csv") %>%
   dplyr::select(accession, species.short, guide, life_form, ecotype,
                 fla, ll,lw, hgt, sb.dw, cd.base, sb.har,sla,fl.n, fl.c, fl.cnr,
                 dth.ar,fn,spl,rb.har,
@@ -270,7 +269,7 @@ heatmap_grob <- grid::grid.grabExpr(
            main = "Trait correlations\nwith PCoA axes")
 )
 
-pdf("../dataset/FigS2_PCoA.pdf", width = 5, height = 6)
+pdf("../dataset/FigS4f_PCoA.pdf", width = 5, height = 6)
 
 grid::grid.draw(heatmap_grob)
 
@@ -328,7 +327,7 @@ pca_plot <- ggpubr::ggarrange(
 
 print(pca_plot)
 
-ggsave("../dataset/Fig2a-e.pdf",
+ggsave("../dataset/Fig4a-e.pdf",
        pca_plot,
        width = 25,
        height = 15,
