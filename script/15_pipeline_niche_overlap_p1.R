@@ -1,5 +1,3 @@
-
-
 #help: https://cran.r-project.org/web/packages/dynRB/vignettes/TutorialdynRB.html
 #Required packages
 
@@ -13,7 +11,7 @@ library(RColorBrewer)
 
 
 # set working directory ####
-setwd("Z:/home/anokye/Doctoral Studies_HHU/Analysis/hordeum_project/2023/ionome/output/lifespan_comparison")
+setwd("your own directory here")
 
 
 #-------------------------------------------------------------------------------#
@@ -35,7 +33,7 @@ all_25_phenos <- read.csv("02_blup_estimates_all_25_traits_processed.csv")%>% #
 # read data: blups-adjusted and phylogeny corrected trait values with 41 accessions
 
 all_25_phenos <- read.csv(
-  "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv")%>%
+  "pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv")%>%
   dplyr::select(life_form, 
                 fla = "Flag_leaf_area",
                 ll = "Flag_leaf_length",
@@ -63,8 +61,6 @@ all_25_phenos <- read.csv(
                 seed.circ = "Grain_circularity",
                 hi = "Harvest_index"
   )
-
-
 
 
 #Formatting data for use in dynRB
@@ -179,7 +175,7 @@ ggplot(Result2, aes(x = V1, y = V2)) +
 
 write.csv(
   Result2,
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/results_niche_overlap_annual_perennial.csv",
+  file = "results_niche_overlap_annual_perennial.csv",
   row.names = FALSE
 )
 
@@ -188,7 +184,7 @@ write.csv(
 
 write.csv(
   Result2,
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/results_niche_overlap_annual_perennial_phylogeny_corrected.csv",
+  file = "results_niche_overlap_annual_perennial_phylogeny_corrected.csv",
   row.names = FALSE
 )
 
@@ -213,7 +209,7 @@ varplot
 #dev.off()
 
 ggsave(
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/trait_vol_annual_perennial.pdf",
+  file = "trait_hypervolume/trait_vol_annual_perennial.pdf",
   plot = varplot,
   width = 900,
   height = 1000,
@@ -224,7 +220,7 @@ ggsave(
 
 
 ggsave(
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/trait_vol_annual_perennial_phylo_corrected.pdf",
+  file = "trait_vol_annual_perennial_phylo_corrected.pdf",
   plot = varplot,
   width = 900,
   height = 1000,
@@ -614,7 +610,7 @@ p1 <- ggplot(
 p1
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/pcoa_phylogeny_corrected.pdf",
+  filename = "trait_hypervolume/pcoa_phylogeny_corrected.pdf",
   plot = p1,
   width = 8,
   height = 6,
@@ -681,7 +677,7 @@ p2
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/PCoA_trait_space_annual_vs_perennial_phylogeny_corrected.pdf",
+  filename = "PCoA_trait_space_annual_vs_perennial_phylogeny_corrected.pdf",
   plot = p1,
   width = 7,
   height = 6,
@@ -691,7 +687,7 @@ ggsave(
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected.pdf",
+  filename = "Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected.pdf",
   plot = p2,
   width = 4,
   height = 4,
@@ -701,7 +697,7 @@ ggsave(
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/PCoA_trait_space_annual_vs_perennial_phylogeny_uncorrected_with_cb.pdf",
+  filename = "PCoA_trait_space_annual_vs_perennial_phylogeny_uncorrected_with_cb.pdf",
   plot = p1,
   width = 7,
   height = 6,
@@ -745,7 +741,7 @@ all_25_phenos <- all_25_phenos[, -2]
 # Phylogeny corrected
 
 all_25_phenos <- read.csv(
-  "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv")%>%
+  "pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv")%>%
   dplyr::select(life_form, accession, 
                 fla = "Flag_leaf_area",
                 ll = "Flag_leaf_length",
@@ -896,14 +892,14 @@ ggplot(Result2, aes(x = V1, y = V2)) +
 # no correction
 write.csv(
   Result2,
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/results_niche_overlap_annual_perennial_no_cultivated_barley.csv",
+  file = "results_niche_overlap_annual_perennial_no_cultivated_barley.csv",
   row.names = FALSE
 )
 
 # with correction
 write.csv(
   Result2,
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/results_niche_overlap_annual_perennial_no_cultivated_barley_phylogeny_corrected.csv",
+  file = "results_niche_overlap_annual_perennial_no_cultivated_barley_phylogeny_corrected.csv",
   row.names = FALSE
 )
 # library
@@ -925,7 +921,7 @@ varplot
 #dev.off()
 
 ggsave(
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/trait_vol_annual_perennial_no_cultivated_barley.pdf",
+  file = "trait_hypervolume/trait_vol_annual_perennial_no_cultivated_barley.pdf",
   plot = varplot,
   width = 900,
   height = 1000,
@@ -936,7 +932,7 @@ ggsave(
 
 
 ggsave(
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/trait_vol_annual_perennial_no_cultivated_barley_phylogeny_corrected.pdf",
+  file = "trait_vol_annual_perennial_no_cultivated_barley_phylogeny_corrected.pdf",
   plot = varplot,
   width = 900,
   height = 1000,
@@ -1455,7 +1451,7 @@ p1 <- ggplot(
 p1
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/pcoa_phylogeny_corrected.pdf",
+  filename = "trait_hypervolume/pcoa_phylogeny_corrected.pdf",
   plot = p1,
   width = 8,
   height = 6,
@@ -1465,7 +1461,7 @@ ggsave(
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/pcoa_phylogeny_corrected_no_cb.pdf",
+  filename = "trait_hypervolume/pcoa_phylogeny_corrected_no_cb.pdf",
   plot = p1,
   width = 8,
   height = 6,
@@ -1531,7 +1527,7 @@ p2
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/PCoA_trait_space_annual_vs_perennial_phylogeny_corrected.pdf",
+  filename = "trait_hypervolume/PCoA_trait_space_annual_vs_perennial_phylogeny_corrected.pdf",
   plot = p1,
   width = 7,
   height = 6,
@@ -1540,7 +1536,7 @@ ggsave(
 )
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/PCoA_trait_space_annual_vs_perennial_phylogeny_corrected_no_cb.pdf",
+  filename = "trait_hypervolume/PCoA_trait_space_annual_vs_perennial_phylogeny_corrected_no_cb.pdf",
   plot = p1,
   width = 7,
   height = 6,
@@ -1552,7 +1548,7 @@ ggsave(
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected.pdf",
+  filename = "trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected.pdf",
   plot = p2,
   width = 4,
   height = 4,
@@ -1562,7 +1558,7 @@ ggsave(
 
 
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected_no_cb.pdf",
+  filename = "trait_hypervolume/Betadisper_trait_dispersion_annual_vs_perennial_phylogeny_corrected_no_cb.pdf",
   plot = p2,
   width = 4,
   height = 4,
@@ -1785,7 +1781,7 @@ names(dta)[5] <-"lifeform"
 
 write.csv(
   dta,
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/phenos.blups.with.all.pcoas.csv",
+  file = "trait_hypervolume/phenos.blups.with.all.pcoas.csv",
   row.names = FALSE
 )
 
@@ -1806,7 +1802,7 @@ library(RColorBrewer)
 #read data
 
 all_39_pcoas <- read.csv(
-  "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/phenos.blups.with.all.pcoas.csv"
+  "phenos.blups.with.all.pcoas.csv"
 ) %>% 
   #filter(life_form=="A")%>% 
   #filter(life_form=="P")%>% 
@@ -1925,7 +1921,7 @@ ggplot(Result2, aes(x = V1, y = V2)) +
 
 write.csv(
   Result2,
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/results_niche_overlap_genetic_annual_perennial_with_bar.csv",
+  file = "results_niche_overlap_genetic_annual_perennial_with_bar.csv",
   row.names = FALSE
 )
 
@@ -1948,7 +1944,7 @@ varplot2
 #dev.off()
 
 ggsave(
-  file = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/trait_hypervolume/trait_vol_annual_perennial_with_bar_genetic_data.pdf",
+  file = "trait_vol_annual_perennial_with_bar_genetic_data.pdf",
   plot = varplot,
   width = 900,
   height = 1000,
