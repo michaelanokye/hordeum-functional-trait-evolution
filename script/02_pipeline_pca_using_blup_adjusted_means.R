@@ -1,4 +1,3 @@
-
 # Title: PCA using blup-adjusted means of 2021 to 2023 data (annual vs. perennial comparative analysis)
 
 # Author: Michael Anokye
@@ -10,7 +9,7 @@ rm(list=ls(all=TRUE)) #Removes all variables in the global environment
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd()
 
 #Sys.time() # prints out the time and date you ran the code
@@ -39,7 +38,7 @@ library(psych)
 
 # DATA FILTERING 
  
-merge.acc.all <- read.csv("../../da-00_blup_estimates/dataset/02_blup_estimates_all_25_traits_processed.csv") %>% 
+merge.acc.all <- read.csv("02_blup_estimates_all_25_traits_processed.csv") %>% 
   dplyr::select(accession, species.short, guide, life_form, ecotype,
                 fla, ll,lw, hgt, sb.dw, cd.base, sb.har,sla,fl.n, fl.c, fl.cnr,  
                 dth.ar,fn,spl,rb.har,
@@ -401,7 +400,7 @@ combined_plot <- ggarrange(
 print(combined_plot)
 
 ggsave(
-  filename = "../dataset/Fig2a-e.pdf",
+  filename = "../dataset/FigS4a-e.pdf",
   plot = combined_plot,
   width = 30, height = 25,   
   units = "cm",
@@ -424,7 +423,7 @@ loadings <- a.pca$rotation[, 1:3]
 # Define a refined color scale for better visibility
 custom_col <- colorRampPalette(c("darkblue", "white", "darkred"))(200)
 
-pdf("../dataset/FigS2.PCA.pdf", width = 5, height = 6)
+pdf("../dataset/FigS4f.pdf", width = 5, height = 6)
 
 pheatmap(
   loadings,
