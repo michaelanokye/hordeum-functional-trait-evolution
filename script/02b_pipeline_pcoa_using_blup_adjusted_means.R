@@ -1,3 +1,8 @@
+# Title: PCoA using blup-adjusted means of 2021 to 2023 data (annual vs. perennial comparative analysis)
+
+# Author: Michael Anokye
+# Date: 13 July 2023
+
 # ===============================
 
 # PCoA SCRIPT (Euclidean distance)
