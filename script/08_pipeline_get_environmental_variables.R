@@ -40,12 +40,12 @@ df <- df %>%
 
 # there are multiple extract() functions in R, mainly raster, terra, dplyr/tidyr (conflict with raster). To force R to use the right one, explicitly call the correct function (here raster) to extract the files 
 
-# elevation: note that I have not saved the tiff files for elevation due to file sizes. You may want to download it from the WoldClim database
+# elevation: note that I have not saved the tiff file for elevation due to file size. You may want to download it from the WoldClim database
 elev=raster::extract(x=raster(paste0("../../../studies/BioClim/resources/wc2.1_2.5m_elev.tif")), 
              y=df[,c(3,2)])
 
 
-# global aridity index: note that I have not saved the tiff files for gai due to file sizes. You may want to download it from the WoldClim database
+# global aridity index: note that I have not saved the tiff file for gai due to file size. You may want to download it from the WoldClim database
 gai=raster::extract(x=raster(paste0("../../../studies/BioClim/resources/ai_v3_yr.tif")), 
             y=df[,c(3,2)])/10000
 
