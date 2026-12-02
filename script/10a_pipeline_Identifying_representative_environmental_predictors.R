@@ -1,4 +1,3 @@
-
 # Title: Identifying representative environmental predictors from six mutually uncorrelated groups of highly correlated variables 
 # Author: Michael Anokye
 # Date: 12 February 2025
@@ -15,7 +14,7 @@ library(terra)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd() 
 
 ############################################################
@@ -26,21 +25,21 @@ set <- 1   # change this to 1, 2, ..., 6 as needed
 ############################################################
 # Read combinations and split into chunks of 70
 ############################################################
-combinations <- read.csv("../../../studies/RepresentativeEnvironmentalVariableSelection/resources/10_script_7---data_envVar_combs.csv")
+combinations <- read.csv("10_script_7---data_envVar_combs.csv")
 chunks <- split(combinations, ceiling(seq_len(nrow(combinations)) / 70))
 combinations <- chunks[[set]]
 
 ############################################################
 # Read occurrence data
 ############################################################
-dta <- read.csv("../../../studies/RepresentativeEnvironmentalVariableSelection/resources/09_data---Hordeum_envVars2.5m_thinned.tsv",
+dta <- read.csv("09_data---Hordeum_envVars2.5m_thinned.tsv",
                 header = TRUE,
                 sep = "\t")[, c(5, 7, 8)]
 
 ############################################################
 # Load environmental rasters (.tif files)
 ############################################################
-world.env <- rast(list.files('../../../studies/BioClim/resources/repo_clim', pattern = "\\.tif$", full.names = TRUE))
+world.env <- rast(list.files('../../../studies/BioClim/resources/repo_clim', pattern = "\\.tif$", full.names = TRUE))#download climatic variables from worldclim. Here, I placed my own in the repo_clim 
 world.env <- setMinMax(world.env)
 ############################################################
 # Prepare species object
