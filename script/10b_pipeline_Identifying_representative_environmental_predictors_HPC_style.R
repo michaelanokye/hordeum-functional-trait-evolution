@@ -9,7 +9,7 @@ library(terra)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd() 
 
 ############################################################################ hpc specific #################################################
@@ -17,7 +17,7 @@ args <- commandArgs(trailingOnly = TRUE)
 set <- as.numeric(args[1])
 
 # read possible variable between-group combinations (see script_7.1)
-combinations <- read.csv("../../../studies/RepresentativeEnvironmentalVariableSelection/resources/10_script_7---data_envVar_combs.csv")
+combinations <- read.csv("10_script_7---data_envVar_combs.csv")
 if (set == 1) {combinations <- combinations[1:70, ]}
 if (set == 2) {combinations <- combinations[71:140, ]}
 if (set == 3) {combinations <- combinations[141:210, ]}
@@ -27,7 +27,7 @@ if (set == 6) {combinations <- combinations[351:420, ]}
 
 ##########################################################################################################################################
 # read the thinned occurrence data (see 6_create_envVar_dataset)
-dta <- read.csv("../../../studies/RepresentativeEnvironmentalVariableSelection/resources/09_data---Hordeum_envVars2.5m_thinned.tsv",
+dta <- read.csv("09_data---Hordeum_envVars2.5m_thinned.tsv",
                 header = TRUE,
                 sep = "\t")[, c(5, 7, 8)]
 
