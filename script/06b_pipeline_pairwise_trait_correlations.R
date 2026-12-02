@@ -1,6 +1,4 @@
-
-
-# Title: Pairwise trait correlations between annuals and perennials - merging two correlation plots
+# Title: Pairwise trait correlations within annuals and perennials - merging two correlation plots and comparing correlation coefficients
 
 # Author: Michael Anokye
 # Date: 31 October 2024 
@@ -18,13 +16,13 @@ library(psych)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd("Z:/home/anokye/Doctoral Studies_HHU/Analysis/hordeum_project/2023/ionome/output/lifespan_comparison")
+setwd("put your own here")
 
 #load data - either use # phylogey corrected data or phylogey uncorrected data: 
 
 
 # phylogey corrected data: 
-# pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv or
+# pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv or 02_blup_estimates_all_25_traits_processed.csv (see below) 
 
 merge.acc.all <- read.csv("pgls_residuals_phylogeny_corrected_25_phenos_41_accs.csv") %>%
   dplyr::select(accession, life_form, guide,
@@ -81,8 +79,6 @@ merge.acc.all <- read.csv("pgls_residuals_phylogeny_corrected_25_phenos_41_accs.
     seed.circ = Grain_circularity,
     hi = Harvest_index
   )
-
-
 
 
 # phylogeny uncorrected data: 
@@ -157,7 +153,7 @@ rownames(ann.cor$p) <- c("Flag leaf area", "Flag leaf length", "Flag leaf width"
 
 
 #pdf(file = paste("all.annuals.lower.diag.merged.with.perHord.upper.diag.final.pdf"))
-pdf(file = paste("Fig3_phylo_corrected_data.pdf"))
+pdf(file = paste("Fig4.pdf"))
 col <- colorRampPalette(c("#BB4444", "#EE9988", "#FFFFFF", "#77AADD", "#4477AA"))
 corrplot::corrplot(ann.cor$r, method = "color",col=col(200),
                    type = "lower",
@@ -257,7 +253,8 @@ corrplot::corrplot(per.cor$r, method = "color",col=col(200),
 
 dev.off()
 
-# exploring
+# exploring - differences in correlation coefficients between annuals and perennials
+# note that the differences in correlation coefficients p-values was imposed on trait-trait correlations in figure 4
 
 # Sample sizes
 
@@ -436,7 +433,7 @@ p
 
 # Save figure
 ggsave(
-  filename = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/correlation_matrices_compared/Annual_vs_Perennial_trait_correlation_difference_phylo_corrected.pdf",
+  filename = "Annual_vs_Perennial_trait_correlation_difference_phylo_corrected.pdf",
   plot = p,
   width = 10,
   height = 9,
@@ -470,7 +467,7 @@ library(psych)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd("Z:/home/anokye/Doctoral Studies_HHU/Analysis/hordeum_project/2023/ionome/output/lifespan_comparison")
+setwd("put your own here")
 
 #load data - either use # phylogey corrected data or phylogey uncorrected data: 
 
@@ -609,7 +606,7 @@ rownames(all.cor$p) <- c("Flag leaf area", "Flag leaf length", "Flag leaf width"
 
 
 #pdf(file = paste("all.annuals.lower.diag.merged.with.perHord.upper.diag.final.pdf"))
-pdf(file = paste("FigS4_phylo_corrected_data.pdf"))
+pdf(file = paste("FigS9.pdf"))
 col <- colorRampPalette(c("#BB4444", "#EE9988", "#FFFFFF", "#77AADD", "#4477AA"))
 corrplot::corrplot(all.cor$r, method = "color",col=col(200),
                    type = "upper",
