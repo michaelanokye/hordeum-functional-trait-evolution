@@ -1,4 +1,3 @@
-
 # ============================================================
 # Estimating effect sizes of life history after accounting
 # for phylogeny
@@ -35,7 +34,7 @@ library(flextable)
 library(officer)
 
 # --- Working directory ---
-setwd("Z:/home/anokye/Doctoral Studies_HHU/Analysis/hordeum_project/2023/ionome/output/lifespan_comparison")
+setwd("put your own here")
 
 # --- Read phylogenetic tree ---
 genTree_raw <- read.tree(
@@ -421,7 +420,7 @@ results_df <- bind_rows(results_list) %>%
 # --- Save detailed results table ---
 # write.csv(
 #   results_df,
-#   "Trait_effect_sizes_detailed.csv",
+#   "TableS6.csv",
 #   row.names = FALSE
 # )
 
@@ -476,7 +475,7 @@ print(p)
 
 # --- Save plots ---
 # ggsave(
-#   "Effect_sizes_phylo_corrected.pdf",
+#   "Fig5.pdf",
 #   p,
 #   width = 10,
 #   height = 10,
@@ -484,7 +483,7 @@ print(p)
 # )
 
 # ggsave(
-#   "Effect_sizes_phylo_corrected.jpeg",
+#   "Fig5.jpeg",
 #   p,
 #   width = 10,
 #   height = 10,
@@ -531,7 +530,7 @@ print(p)
 
 # --- Save plot ---
 ggsave(
-  "../dataset/Fig4.pdf",
+  "Fig5.pdf",
   p,
   width = 10,
   height = 10,
@@ -541,7 +540,7 @@ ggsave(
 
 # --- Save plot ---
 ggsave(
-  "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/lm/Fig4.pdf",
+  "Fig5.pdf",
   p,
   width = 10,
   height = 10,
@@ -550,7 +549,7 @@ ggsave(
 
 
 # ggsave(
-#   "Effect_sizes_phylo_corrected_colored2.jpeg",
+#   "Fig5.jpeg",
 #   p,
 #   width = 10,
 #   height = 10,
@@ -692,5 +691,5 @@ doc <- read_docx() %>%
 
 print(
   doc,
-  target = "Z:/shared/Publications/Michael Anokye/submission_no.1/Comments submission 1/lm/TableS6.docx"
+  target = "TableS6.docx"
 )
