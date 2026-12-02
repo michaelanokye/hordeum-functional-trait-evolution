@@ -1,4 +1,3 @@
-
 # Title: Pre-treament of environmental data : identifying collinear groups in climatic variables
 
 # Author: Michael Anokye
@@ -7,7 +6,7 @@
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd(dirname("put your own here")
 getwd() 
 
 # Introduction
@@ -21,7 +20,7 @@ getwd()
 rm(list = ls())
 #env <- read.delim("../dataset/09_data---Hordeum_envVars2.5m_thinned.tsv", header=T)# use this if you want to do it from scratch
 #load("../dataset/08_env_clustering_SchmidStyle.RData")# using information from already performed analysis. 
-load("../../../studies/EnvironmentalVariablesClusteringSchmidStyle/resources/08_env_clustering_SchmidStyle.RData")# using information from already performed analysis. 
+load("08_env_clustering_SchmidStyle.RData")# using information from already performed analysis. 
 
 
 ## Generate synthetic environmental variables
@@ -97,7 +96,7 @@ grp.indx.plot <- function(){plot(x = grp$Cluster_Index$Threshold, y = grp$Cluste
 }
 
 #pdf(file = paste("cluster.index.cutoff.more.acc_final.pdf"))
-pdf(file = paste("../dataset/FigS6a.pdf"))
+pdf(file = paste("FigS6a.pdf"))
 grp.indx.plot()
 dev.off()
 
@@ -107,7 +106,7 @@ dev.off()
 #pdf(file = paste("env.var.clustering.more.acc_final.pdf"))
 #while (!is.null(dev.list())) dev.off()# force close
 
-pdf(file = paste("../dataset/FigS6b.pdf"))
+pdf(file = paste("FigS6b.pdf"))
 dend.cut.plot <- function(){
   R2.dist <- 1-(cor(env)^2)
   hc <- hclust(as.dist(R2.dist), method = "complete") 
@@ -210,7 +209,7 @@ melt.r2 <- reshape2::melt(r2)
 
 
 #pdf(file = paste("r.ship_syn.env.var.more.acc.final.pdf"))
-pdf(file = paste("../dataset/FigS6c.pdf"))
+pdf(file = paste("FigS6c.pdf"))
 ggheatmap <- ggplot(melt.r2, aes(Var2, Var1, fill = value))+
   geom_tile(color = "white")+
   scale_fill_gradient2(low = "blue", high = "red", mid = "white", 
