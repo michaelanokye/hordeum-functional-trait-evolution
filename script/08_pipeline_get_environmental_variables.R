@@ -1,4 +1,3 @@
-
 # Title: Generating climatic variables from worldClim database (I used WorlClim version 2 and downloaded at 2.5-minute spatial resolution)
 
 # Author: Michael Anokye
@@ -12,13 +11,13 @@ library(raster)
 # -------------------------------
 # Set working dir to path of script
 # -------------------------------
-setwd(dirname(normalizePath(ifelse(grepl("^--file=", commandArgs()), sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())]), rstudioapi::getActiveDocumentContext()$path))))
+setwd("put your own here")
 getwd() 
 
 # load observation data
 
 #df <- read.csv("../dataset/04_accesions_environmental_coordinates.csv")
-df <- read.csv("../../../studies/GeoCoordinates/resources/04_accesions_environmental_coordinates.csv")
+df <- read.csv("04_accesions_environmental_coordinates.csv")
 
 
 # some accessions were dropped for different reasons: either absent from the accessions-based phylogenetic tree, missing leaf size traits or data present for only one season
